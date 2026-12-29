@@ -409,7 +409,7 @@ def fetch_roster():
     return players
 
 
-def call_gemini_json(prompt, models=("gemini-3.8-flash", "gemini-2.0-flash")):
+def call_gemini_json(prompt, models=("gemini-3.5-flash-lite", "gemini-3.8-flash")):
     if not GEMINI_API_KEY:
         print("[warn] GEMINI_API_KEY not set. Skipping AI enrichment.")
         return None
@@ -432,7 +432,7 @@ def call_gemini_json(prompt, models=("gemini-3.8-flash", "gemini-2.0-flash")):
             method="POST"
         )
         try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            with urllib.request.urlopen(req, timeout=120) as resp:
                 res = json.loads(resp.read().decode("utf-8"))
             text = res["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
