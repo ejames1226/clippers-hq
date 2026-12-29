@@ -1,0 +1,85 @@
+{
+  "last_updated_pt": "Waiting for first live scan \u2014 trigger 'Clippers HQ Scanner' in GitHub Actions!",
+  "last_updated_iso": "2026-12-28T20:00:00-08:00",
+  "team": {
+    "name": "LA Clippers",
+    "record": "Live on first scan",
+    "standing": "Western Conference",
+    "streak": "--",
+    "next_game": {
+      "opponent": "Run first scan to load live schedule",
+      "date_pt": "Upcoming",
+      "is_home": true,
+      "is_rivalry": false,
+      "venue": "Intuit Dome"
+    }
+  },
+  "daily_tldr": "Your Clippers HQ scanner is installed! Go to your GitHub repo -> Actions tab -> click 'Clippers HQ Scanner' -> 'Run workflow' to pull today's live Clippers news, Gemini AI summaries, player stats, and Picture of the Day.",
+  "picture_of_the_day": {
+    "image_url": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+    "caption": "Clippers HQ Ready \u2014 Live Picture of the Day will auto-update on your first scan.",
+    "source": "Clippers HQ",
+    "article_url": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+  },
+  "articles": [
+    {
+      "title": "Welcome to Clippers HQ \u2014 How Your 7x-Daily Briefing Works",
+      "source": "Clippers HQ Setup",
+      "published": "Just now",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "Every day at 5am, 9am, 12pm, 3pm, 5pm, 8pm, and 9pm PT, your private GitHub scanner checks ESPN, Clips Nation, HoopsHype, CBS Sports, Yahoo, and Clippers beat writers. Gemini AI filters out the noise and drops the top 5-10 stories right here.",
+      "why_it_matters": "You stay 100% locked in on trades, injuries, player development, and Intuit Dome storylines in under 2 minutes.",
+      "url": "https://www.espn.com/nba/team/_/name/lac/la-clippers",
+      "image_url": ""
+    }
+  ],
+  "trade_buzz": [
+    {
+      "headline": "Live Trade Rumor Tracker Standing By",
+      "heat": "Medium",
+      "summary": "Once your first scan runs, Gemini AI will track Clippers trade rumors, expiring contracts, draft assets, and potential targets leading up to the NBA Trade Deadline.",
+      "players_mentioned": [
+        "Roster Scan Pending"
+      ]
+    }
+  ],
+  "dev_spotlight": {
+    "player": "Young Core & Rotation Watch",
+    "summary": "Your first scan will analyze recent minutes, shooting efficiency, and role changes to highlight which Clippers are stepping up."
+  },
+  "players": [],
+  "upcoming_games": [],
+  "key_dates": [
+    {
+      "title": "NBA Trade Deadline",
+      "date": "2027-02-04",
+      "tag": "Trades",
+      "note": "12:00 PM PT \u2014 Final buzzer for mid-season roster moves."
+    },
+    {
+      "title": "NBA All-Star Weekend",
+      "date": "2027-02-19",
+      "tag": "Milestone",
+      "note": "Mid-season break & player rest window."
+    },
+    {
+      "title": "Regular Season Finale",
+      "date": "2027-04-11",
+      "tag": "Playoffs",
+      "note": "Final seeding locked for Western Conference."
+    },
+    {
+      "title": "NBA Play-In Tournament",
+      "date": "2027-04-13",
+      "tag": "Playoffs",
+      "note": "Seeds 7-10 battle for final playoff spots."
+    },
+    {
+      "title": "NBA Playoffs Begin",
+      "date": "2027-04-17",
+      "tag": "Playoffs",
+      "note": "First Round tips off."
+    }
+  ]
+}

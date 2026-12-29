@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B132B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Clippers HQ</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <style>
+    :root {
+      --bg: #070D1F;
+      --surface: #0F1A36;
+      --surface-2: #162447;
+      --border: rgba(255,255,255,0.09);
+      --red: #C8102E;
+      --red-glow: rgba(200,16,46,0.22);
+      --blue: #1D428A;
+      --blue-bright: #4EA1FF;
+      --text: #F4F7FB;
+      --muted: #9AA8C7;
+      --green: #22C55E;
+      --amber: #F59E0B;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.45;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(7, 13, 31, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand img { width: 34px; height: 34px; border-radius: 9px; }
+    .brand-title { font-weight: 800; font-size: 1.08rem; letter-spacing: 0.4px; }
+    .brand-sub { font-size: 0.72rem; color: var(--muted); }
+    .record-pill {
+      background: linear-gradient(135deg, var(--blue), #102554);
+      border: 1px solid rgba(78,161,255,0.35);
+      padding: 6px 11px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 700;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .streak-dot {
+      font-size: 0.7rem; padding: 2px 6px; border-radius: 999px;
+      background: rgba(255,255,255,0.12); color: #fff;
+    }
+
+    /* Main Container */
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 14px 14px 92px;
+    }
+
+    .tab-panel { display: none; animation: fadeIn 0.2s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+    .card-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .section-label {
+      font-size: 0.72rem; font-weight: 800; letter-spacing: 1px;
+      text-transform: uppercase; color: var(--blue-bright);
+    }
+
+    /* TLDR Banner */
+    .tldr-card {
+      background: linear-gradient(135deg, rgba(200,16,46,0.18), rgba(29,66,138,0.22));
+      border: 1px solid rgba(200,16,46,0.4);
+    }
+    .tldr-text { font-size: 0.94rem; color: #fff; margin: 6px 0 0; }
+    .updated-line { font-size: 0.72rem; color: var(--muted); margin-top: 8px; }
+
+    /* Picture of the Day */
+    .potd-wrap {
+      position: relative; border-radius: var(--radius); overflow: hidden;
+      border: 1px solid var(--border); margin-bottom: 14px;
+      background: #0B132B;
+    }
+    .potd-img {
+      width: 100%; height: 220px; object-fit: cover; display: block;
+      background: #0B132B;
+    }
+    .potd-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(7,13,31,0.96) 5%, rgba(7,13,31,0.2) 60%, transparent);
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 14px;
+    }
+    .potd-badge {
+      position: absolute; top: 10px; left: 10px;
+      background: var(--red); color: #fff;
+      font-size: 0.68rem; font-weight: 800; letter-spacing: 0.8px;
+      text-transform: uppercase; padding: 4px 9px; border-radius: 999px;
+    }
+    .potd-caption { font-size: 0.92rem; font-weight: 700; margin: 0 0 4px; }
+    .potd-meta { font-size: 0.74rem; color: var(--muted); }
+
+    /* Chips / Filters */
+    .chips {
+      display: flex; gap: 7px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      flex: 0 0 auto;
+      background: var(--surface); border: 1px solid var(--border);
+      color: var(--muted); font-size: 0.78rem; font-weight: 600;
+      padding: 6px 12px; border-radius: 999px; cursor: pointer;
+    }
+    .chip.active {
+      background: var(--red); border-color: var(--red); color: #fff;
+    }
+
+    /* Article Cards */
+    .article-card { padding: 14px; }
+    .article-top { display: flex; gap: 12px; align-items: flex-start; }
+    .article-thumb {
+      width: 78px; height: 78px; border-radius: 10px; object-fit: cover;
+      flex-shrink: 0; background: var(--surface-2);
+    }
+    .cat-pill {
+      display: inline-block; font-size: 0.66rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.6px;
+      padding: 3px 8px; border-radius: 6px; margin-bottom: 6px;
+      background: rgba(78,161,255,0.15); color: var(--blue-bright);
+    }
+    .cat-pill.breaking { background: var(--red); color: #fff; }
+    .cat-pill.trades { background: rgba(245,158,11,0.2); color: #FBBF24; }
+    .cat-pill.injuries { background: rgba(239,68,68,0.2); color: #F87171; }
+    .article-title { font-size: 0.98rem; font-weight: 700; margin: 0 0 5px; color: #fff; }
+    .article-meta { font-size: 0.72rem; color: var(--muted); margin-bottom: 8px; }
+    .article-summary { font-size: 0.88rem; color: #DCE4F5; margin: 0 0 8px; }
+    .why-box {
+      background: rgba(29,66,138,0.22);
+      border-left: 3px solid var(--blue-bright);
+      padding: 8px 10px; border-radius: 0 8px 8px 0;
+      font-size: 0.82rem; color: #CFE2FF; margin-bottom: 10px;
+    }
+    .read-link {
+      display: inline-flex; align-items: center; gap: 5px;
+      color: var(--blue-bright); font-size: 0.8rem; font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* Players Grid */
+    .search-box {
+      width: 100%; background: var(--surface); border: 1px solid var(--border);
+      color: #fff; padding: 11px 14px; border-radius: 12px;
+      font-size: 0.92rem; margin-bottom: 12px; outline: none;
+    }
+    .search-box:focus { border-color: var(--blue-bright); }
+    .player-row {
+      display: flex; align-items: center; gap: 12px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 11px 12px; margin-bottom: 10px;
+      cursor: pointer; transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .player-row:active { transform: scale(0.985); border-color: var(--blue-bright); }
+    .p-headshot {
+      width: 54px; height: 54px; border-radius: 50%; object-fit: cover;
+      background: var(--surface-2); border: 2px solid var(--blue);
+      flex-shrink: 0;
+    }
+    .p-main { flex: 1; min-width: 0; }
+    .p-name { font-weight: 700; font-size: 0.96rem; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .p-sub { font-size: 0.75rem; color: var(--muted); }
+    .status-tag {
+      font-size: 0.65rem; font-weight: 800; padding: 2px 6px; border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .status-active { background: rgba(34,197,94,0.16); color: #4ADE80; }
+    .status-out { background: rgba(239,68,68,0.2); color: #F87171; }
+    .p-stats-mini {
+      display: flex; gap: 10px; text-align: center; flex-shrink: 0;
+    }
+    .stat-mini-val { font-weight: 800; font-size: 0.95rem; }
+    .stat-mini-lbl { font-size: 0.64rem; color: var(--muted); text-transform: uppercase; }
+
+    /* Trade Buzz & Dates */
+    .heat-pill {
+      font-size: 0.68rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; text-transform: uppercase;
+    }
+    .heat-High { background: var(--red); color: #fff; }
+    .heat-Medium { background: rgba(245,158,11,0.22); color: #FBBF24; }
+    .heat-Low { background: rgba(78,161,255,0.18); color: var(--blue-bright); }
+
+    .countdown-card {
+      background: linear-gradient(135deg, #1B1030, #162447);
+      border: 1px solid rgba(200,16,46,0.45);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .countdown-num { font-size: 2rem; font-weight: 900; color: var(--red); line-height: 1; }
+    .game-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 11px 0; border-bottom: 1px solid var(--border);
+    }
+    .game-row:last-child { border-bottom: none; }
+    .rivalry-tag {
+      display: inline-block; background: var(--red); color: #fff;
+      font-size: 0.64rem; font-weight: 800; padding: 2px 7px; border-radius: 6px;
+      text-transform: uppercase; margin-top: 3px;
+    }
+
+    /* Bottom Nav */
+    .bottom-nav {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
+      background: rgba(11, 19, 43, 0.96);
+      backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      display: flex; justify-content: space-around;
+      padding: 8px 6px calc(8px + env(safe-area-inset-bottom));
+    }
+    .nav-btn {
+      background: none; border: none; color: var(--muted);
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      font-size: 0.7rem; font-weight: 700; cursor: pointer; padding: 4px 10px;
+    }
+    .nav-btn svg { width: 22px; height: 22px; }
+    .nav-btn.active { color: #fff; }
+    .nav-btn.active svg { color: var(--red); }
+
+    /* Player Deep-Dive Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(3, 6, 16, 0.84);
+      backdrop-filter: blur(6px);
+      display: none; align-items: flex-end; justify-content: center;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-sheet {
+      width: 100%; max-width: 680px; max-height: 91vh; overflow-y: auto;
+      background: var(--bg); border-top: 2px solid var(--red);
+      border-radius: 22px 22px 0 0; padding: 18px 16px 32px;
+      animation: slideUp 0.22s ease;
+    }
+    @keyframes slideUp { from { transform: translateY(40px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    .modal-close {
+      background: var(--surface-2); border: 1px solid var(--border);
+      color: #fff; border-radius: 999px; width: 34px; height: 34px;
+      font-size: 1.1rem; cursor: pointer;
+    }
+    .stat-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0;
+    }
+    .stat-box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 10px 6px; text-align: center;
+    }
+    .stat-box .v { font-size: 1.12rem; font-weight: 800; }
+    .stat-box .k { font-size: 0.66rem; color: var(--muted); text-transform: uppercase; }
+
+    /* Shooting Bars & Charts */
+    .bar-row { margin-bottom: 9px; }
+    .bar-label { display: flex; justify-content: space-between; font-size: 0.78rem; margin-bottom: 4px; }
+    .bar-track { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--blue), var(--blue-bright)); }
+    .bar-fill.red { background: linear-gradient(90deg, #990B22, var(--red)); }
+
+    .ai-block {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px; margin-bottom: 10px;
+    }
+    .ai-block h4 { margin: 0 0 5px; font-size: 0.8rem; color: var(--blue-bright); text-transform: uppercase; letter-spacing: 0.6px; }
+    .ai-block p { margin: 0; font-size: 0.88rem; color: #E2E9F7; }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <img src="icon-192.png" alt="LAC" />
+      <div>
+        <div class="brand-title">CLIPPERS HQ</div>
+        <div class="brand-sub" id="teamStanding">LA Clippers • Daily Intel</div>
+      </div>
+    </div>
+    <div class="record-pill">
+      <span id="teamRecord">--</span>
+      <span class="streak-dot" id="teamStreak">--</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- TAB 1: BRIEFING -->
+    <section id="tab-briefing" class="tab-panel active">
+      <div class="card tldr-card">
+        <div class="section-label">Today's 30-Second Briefing</div>
+        <p class="tldr-text" id="dailyTldr">Loading latest Clippers briefing...</p>
+        <div class="updated-line" id="lastUpdated">Syncing...</div>
+      </div>
+
+      <!-- Picture of the Day -->
+      <a id="potdLink" href="#" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:block;">
+        <div class="potd-wrap">
+          <span class="potd-badge">Picture of the Day</span>
+          <img id="potdImg" class="potd-img" src="icon-512.png" alt="Clippers Picture of the Day" />
+          <div class="potd-overlay">
+            <p class="potd-caption" id="potdCaption">Loading Picture of the Day...</p>
+            <div class="potd-meta" id="potdSource"></div>
+          </div>
+        </div>
+      </a>
+
+      <!-- Category Filter Chips -->
+      <div class="chips" id="newsChips">
+        <button class="chip active" data-cat="All">All Top Stories</button>
+        <button class="chip" data-cat="Breaking">Breaking</button>
+        <button class="chip" data-cat="Trades">Trades</button>
+        <button class="chip" data-cat="Injuries">Injuries</button>
+        <button class="chip" data-cat="Player Dev">Player Dev</button>
+        <button class="chip" data-cat="Game Recap">Game Recap</button>
+        <button class="chip" data-cat="Rivalry">Rivalry</button>
+      </div>
+
+      <div id="articlesList"></div>
+    </section>
+
+    <!-- TAB 2: PLAYERS -->
+    <section id="tab-players" class="tab-panel">
+      <input type="search" id="playerSearch" class="search-box" placeholder="Search Clippers roster (e.g. Kawhi, Harden, Zubac)..." />
+      <div id="playersList"></div>
+    </section>
+
+    <!-- TAB 3: TRADES & DEV -->
+    <section id="tab-trades" class="tab-panel">
+      <div class="card countdown-card" id="tradeDeadlineCard">
+        <div>
+          <div class="section-label" style="color:#FF6B81;">NBA Trade Deadline</div>
+          <div style="font-size:0.95rem;font-weight:700;margin-top:3px;" id="deadlineDateLabel">Feb 4, 2027 • 12:00 PM PT</div>
+          <div style="font-size:0.78rem;color:var(--muted);margin-top:2px;">Final buzzer for Clippers mid-season moves</div>
+        </div>
+        <div style="text-align:right;">
+          <div class="countdown-num" id="deadlineDays">--</div>
+          <div style="font-size:0.7rem;color:var(--muted);text-transform:uppercase;font-weight:700;">Days Left</div>
+        </div>
+      </div>
+
+      <div class="card" id="devSpotlightCard">
+        <div class="section-label">Player Development Spotlight</div>
+        <h3 style="margin:6px 0 4px;font-size:1.02rem;" id="devPlayerName">--</h3>
+        <p style="margin:0;font-size:0.88rem;color:#DCE4F5;" id="devSummary">--</p>
+      </div>
+
+      <div class="section-label" style="margin:14px 4px 10px;">Clippers Trade Rumor Mill</div>
+      <div id="tradeBuzzList"></div>
+    </section>
+
+    <!-- TAB 4: GAMES & DATES -->
+    <section id="tab-dates" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div class="section-label">Upcoming Schedule & Rivalries</div>
+        </div>
+        <div id="upcomingGamesList"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="section-label">Key NBA Dates</div>
+        </div>
+        <div id="keyDatesList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-tab="briefing">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      <span>Briefing</span>
+    </button>
+    <button class="nav-btn" data-tab="players">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+      <span>Players</span>
+    </button>
+    <button class="nav-btn" data-tab="trades">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3l4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16"/></svg>
+      <span>Trades</span>
+    </button>
+    <button class="nav-btn" data-tab="dates">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+      <span>Schedule</span>
+    </button>
+  </nav>
+
+  <!-- Player Deep Dive Modal -->
+  <div class="modal-backdrop" id="playerModal">
+    <div class="modal-sheet" id="playerModalContent"></div>
+  </div>
+
+  <script>
+    let APP_DATA = null;
+    let activeCat = 'All';
+
+    // Register Service Worker for Android PWA install
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    // Tab switching
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    // News filter chips
+    document.querySelectorAll('#newsChips .chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('#newsChips .chip').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        activeCat = chip.dataset.cat;
+        renderArticles();
+      });
+    });
+
+    // Player search
+    document.getElementById('playerSearch').addEventListener('input', (e) => {
+      renderPlayers(e.target.value.trim().toLowerCase());
+    });
+
+    // Close modal on backdrop click
+    document.getElementById('playerModal').addEventListener('click', (e) => {
+      if (e.target.id === 'playerModal') closeModal();
+    });
+
+    function closeModal() {
+      document.getElementById('playerModal').classList.remove('open');
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+    }
+
+    function renderArticles() {
+      const list = document.getElementById('articlesList');
+      const articles = (APP_DATA.articles || []).filter(a => {
+        if (activeCat === 'All') return true;
+        if (activeCat === 'Breaking') return a.is_breaking || a.category === 'Breaking';
+        return (a.category || '').toLowerCase() === activeCat.toLowerCase();
+      });
+
+      if (!articles.length) {
+        list.innerHTML = `<div class="card" style="text-align:center;color:var(--muted);">No stories in "${esc(activeCat)}" on this scan.</div>`;
+        return;
+      }
+
+      list.innerHTML = articles.map(a => {
+        const catClass = a.is_breaking ? 'breaking' : (a.category || '').toLowerCase();
+        const badgeText = a.is_breaking ? 'BREAKING' : (a.category || 'Clippers');
+        const thumb = a.image_url ? `<img class="article-thumb" src="${esc(a.image_url)}" alt="" onerror="this.style.display='none'" />` : '';
+        return `
+          <article class="card article-card">
+            <div class="article-top">
+              <div style="flex:1;min-width:0;">
+                <span class="cat-pill ${esc(catClass)}">${esc(badgeText)}</span>
+                <h3 class="article-title">${esc(a.title)}</h3>
+                <div class="article-meta">${esc(a.source)} • ${esc(a.published || 'Recent')}</div>
+              </div>
+              ${thumb}
+            </div>
+            <p class="article-summary">${esc(a.summary)}</p>
+            ${a.why_it_matters ? `<div class="why-box"><strong>Why it matters:</strong> ${esc(a.why_it_matters)}</div>` : ''}
+            <a class="read-link" href="${esc(a.url)}" target="_blank" rel="noopener">Read full source &rarr;</a>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderPlayers(filter = '') {
+      const list = document.getElementById('playersList');
+      const players = (APP_DATA.players || []).filter(p =>
+        !filter || p.name.toLowerCase().includes(filter) || (p.position || '').toLowerCase().includes(filter)
+      );
+
+      if (!players.length) {
+        list.innerHTML = `<div class="card" style="text-align:center;color:var(--muted);">No players loaded yet. Run the GitHub Actions scanner to pull the live Clippers roster & stats!</div>`;
+        return;
+      }
+
+      list.innerHTML = players.map(p => {
+        const isHealthy = (p.status || 'Active').toLowerCase() === 'active';
+        const st = p.stats || {};
+        return `
+          <div class="player-row" onclick="openPlayerModal('${esc(p.id)}')">
+            <img class="p-headshot" src="${esc(p.headshot)}" alt="${esc(p.name)}" onerror="this.src='icon-192.png'" />
+            <div class="p-main">
+              <div class="p-name">
+                ${esc(p.name)}
+                <span class="status-tag ${isHealthy ? 'status-active' : 'status-out'}">${esc(p.status || 'Active')}</span>
+              </div>
+              <div class="p-sub">#${esc(p.jersey)} • ${esc(p.position)} • ${esc(p.salary)}</div>
+            </div>
+            <div class="p-stats-mini">
+              <div><div class="stat-mini-val">${st.ppg ?? 0}</div><div class="stat-mini-lbl">PPG</div></div>
+              <div><div class="stat-mini-val">${st.rpg ?? 0}</div><div class="stat-mini-lbl">RPG</div></div>
+              <div><div class="stat-mini-val">${st.apg ?? 0}</div><div class="stat-mini-lbl">APG</div></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Custom SVG Radar Graphic for Gemini Player Ratings
+    function buildRadarSVG(ratings) {
+      const r = ratings || { offense: 70, defense: 70, playmaking: 65, dev_upside: 70, trade_buzz: 30 };
+      const axes = [
+        { label: 'OFF', val: Math.min(99, Math.max(10, Number(r.offense) || 70)) },
+        { label: 'DEF', val: Math.min(99, Math.max(10, Number(r.defense) || 70)) },
+        { label: 'PLY', val: Math.min(99, Math.max(10, Number(r.playmaking) || 65)) },
+        { label: 'DEV', val: Math.min(99, Math.max(10, Number(r.dev_upside) || 70)) },
+        { label: 'TRD', val: Math.min(99, Math.max(10, Number(r.trade_buzz) || 25)) }
+      ];
+      const cx = 110, cy = 105, maxR = 72;
+      const pt = (i, pct) => {
+        const angle = (Math.PI * 2 * i / axes.length) - Math.PI / 2;
+        return [cx + Math.cos(angle) * maxR * (pct / 100), cy + Math.sin(angle) * maxR * (pct / 100)];
+      };
+      const rings = [33, 66, 100].map(p => {
+        const pts = axes.map((_, i) => pt(i, p).join(',')).join(' ');
+        return `<polygon points="${pts}" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>`;
+      }).join('');
+      const spokes = axes.map((a, i) => {
+        const [x, y] = pt(i, 100);
+        const [lx, ly] = pt(i, 122);
+        return `
+          <line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+          <text x="${lx}" y="${ly}" fill="#9AA8C7" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="middle">${a.label} ${a.val}</text>
+        `;
+      }).join('');
+      const dataPts = axes.map((a, i) => pt(i, a.val).join(',')).join(' ');
+      return `
+        <svg viewBox="0 0 220 210" style="width:100%;max-width:230px;display:block;margin:0 auto;">
+          ${rings}
+          ${spokes}
+          <polygon points="${dataPts}" fill="rgba(200,16,46,0.35)" stroke="#C8102E" stroke-width="2.2"/>
+        </svg>
+      `;
+    }
+
+    // Custom SVG Last-5-Games Points Trend Bar Chart
+    function buildLast5SVG(last5) {
+      if (!last5 || !last5.length) {
+        return `<div style="font-size:0.8rem;color:var(--muted);text-align:center;padding:12px;">No recent game log available yet.</div>`;
+      }
+      const maxPts = Math.max(15, ...last5.map(g => g.pts || 0));
+      const w = 280, h = 110, padB = 24, padT = 18;
+      const barW = 32;
+      const gap = (w - barW * last5.length) / (last5.length + 1);
+      const bars = last5.map((g, i) => {
+        const bh = Math.max(6, ((g.pts || 0) / maxPts) * (h - padB - padT));
+        const x = gap + i * (barW + gap);
+        const y = h - padB - bh;
+        return `
+          <rect x="${x}" y="${y}" width="${barW}" height="${bh}" rx="6" fill="url(#barGrad)"/>
+          <text x="${x + barW/2}" y="${y - 5}" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">${g.pts}</text>
+          <text x="${x + barW/2}" y="${h - 7}" fill="#9AA8C7" font-size="10" font-weight="700" text-anchor="middle">${esc(g.opp)}</text>
+        `;
+      }).join('');
+      return `
+        <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-width:320px;display:block;margin:0 auto;">
+          <defs>
+            <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4EA1FF"/>
+              <stop offset="100%" stop-color="#1D428A"/>
+            </linearGradient>
+          </defs>
+          ${bars}
+        </svg>
+      `;
+    }
+
+    function openPlayerModal(id) {
+      const p = (APP_DATA.players || []).find(x => String(x.id) === String(id));
+      if (!p) return;
+      const st = p.stats || {};
+      const ai = p.ai_deep_dive || {};
+      const isHealthy = (p.status || 'Active').toLowerCase() === 'active';
+
+      document.getElementById('playerModalContent').innerHTML = `
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img class="p-headshot" style="width:64px;height:64px;" src="${esc(p.headshot)}" alt="${esc(p.name)}" onerror="this.src='icon-192.png'" />
+            <div>
+              <h2 style="margin:0;font-size:1.2rem;">${esc(p.name)}</h2>
+              <div style="font-size:0.78rem;color:var(--muted);">#${esc(p.jersey)} • ${esc(p.position)} • ${esc(p.height)}, ${esc(p.weight)} • Age ${esc(p.age)}</div>
+              <div style="margin-top:4px;display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <span class="status-tag ${isHealthy ? 'status-active' : 'status-out'}">${esc(p.status || 'Active')}</span>
+                <span style="font-size:0.74rem;color:#CFE2FF;font-weight:700;">${esc(p.salary)}</span>
+              </div>
+            </div>
+          </div>
+          <button class="modal-close" onclick="closeModal()">&times;</button>
+        </div>
+
+        ${p.injury_note ? `<div class="why-box" style="margin-top:12px;border-left-color:var(--red);background:var(--red-glow);"><strong>Injury Update:</strong> ${esc(p.injury_note)}</div>` : ''}
+
+        <div class="stat-grid">
+          <div class="stat-box"><div class="v">${st.ppg ?? 0}</div><div class="k">PPG</div></div>
+          <div class="stat-box"><div class="v">${st.rpg ?? 0}</div><div class="k">RPG</div></div>
+          <div class="stat-box"><div class="v">${st.apg ?? 0}</div><div class="k">APG</div></div>
+          <div class="stat-box"><div class="v">${st.mpg ?? 0}</div><div class="k">MPG</div></div>
+        </div>
+
+        <div class="card" style="margin-bottom:12px;">
+          <div class="section-label" style="margin-bottom:10px;">Shooting Splits</div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Field Goal %</span><strong>${st.fg_pct ?? 0}%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, st.fg_pct || 0)}%"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>3-Point %</span><strong>${st.fg3_pct ?? 0}%</strong></div>
+            <div class="bar-track"><div class="bar-fill red" style="width:${Math.min(100, st.fg3_pct || 0)}%"></div></div>
+          </div>
+          <div class="bar-row" style="margin-bottom:0;">
+            <div class="bar-label"><span>Free Throw %</span><strong>${st.ft_pct ?? 0}%</strong></div>
+            <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, st.ft_pct || 0)}%"></div></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-bottom:12px;">
+          <div class="section-label" style="margin-bottom:6px;">Last 5 Games — Points Trend</div>
+          ${buildLast5SVG(p.last5)}
+        </div>
+
+        <div class="card" style="margin-bottom:12px;">
+          <div class="section-label" style="margin-bottom:6px;">Gemini AI Scouting Profile</div>
+          ${buildRadarSVG(ai.ratings)}
+        </div>
+
+        <div class="ai-block">
+          <h4>Role & Current Form</h4>
+          <p>${esc(ai.role_and_form)}</p>
+        </div>
+        <div class="ai-block">
+          <h4>Player Development Watch</h4>
+          <p>${esc(ai.development_watch)}</p>
+        </div>
+        <div class="ai-block">
+          <h4>Contract & Trade Outlook</h4>
+          <p>${esc(ai.trade_and_contract)}</p>
+        </div>
+      `;
+      document.getElementById('playerModal').classList.add('open');
+    }
+
+    function renderTradesAndDates() {
+      // Trade deadline countdown
+      const dl = (APP_DATA.key_dates || []).find(d => d.title.toLowerCase().includes('trade deadline'));
+      if (dl) {
+        const diff = Math.ceil((new Date(dl.date + 'T20:00:00Z') - new Date()) / 86400000);
+        document.getElementById('deadlineDays').textContent = diff > 0 ? diff : '0';
+        document.getElementById('deadlineDateLabel').textContent = `${dl.date} • 12:00 PM PT`;
+      }
+
+      const dev = APP_DATA.dev_spotlight || {};
+      document.getElementById('devPlayerName').textContent = dev.player || 'Clippers Core Watch';
+      document.getElementById('devSummary').textContent = dev.summary || '';
+
+      const buzz = APP_DATA.trade_buzz || [];
+      document.getElementById('tradeBuzzList').innerHTML = buzz.length ? buzz.map(b => `
+        <div class="card">
+          <div class="card-header">
+            <strong style="font-size:0.96rem;">${esc(b.headline)}</strong>
+            <span class="heat-pill heat-${esc(b.heat || 'Medium')}">${esc(b.heat || 'Medium')}</span>
+          </div>
+          <p style="margin:0 0 8px;font-size:0.86rem;color:#DCE4F5;">${esc(b.summary)}</p>
+          <div style="font-size:0.74rem;color:var(--blue-bright);font-weight:700;">
+            ${(b.players_mentioned || []).map(x => '#' + esc(x)).join('  ')}
+          </div>
+        </div>
+      `).join('') : `<div class="card" style="color:var(--muted);">No active trade chatter on this scan.</div>`;
+
+      const games = APP_DATA.upcoming_games || [];
+      document.getElementById('upcomingGamesList').innerHTML = games.length ? games.map(g => `
+        <div class="game-row">
+          <div>
+            <div style="font-weight:700;font-size:0.94rem;">${g.is_home ? 'vs' : '@'} ${esc(g.opponent)}</div>
+            <div style="font-size:0.75rem;color:var(--muted);">${esc(g.date_pt)} • ${esc(g.venue)}</div>
+            ${g.is_rivalry ? `<span class="rivalry-tag">${esc(g.rivalry_label || 'Rivalry Matchup')}</span>` : ''}
+          </div>
+          <div style="font-size:0.72rem;color:var(--blue-bright);font-weight:700;text-align:right;">${esc(g.broadcast || '')}</div>
+        </div>
+      `).join('') : `<div style="color:var(--muted);font-size:0.85rem;">Run the GitHub Actions scanner to load the live Clippers schedule.</div>`;
+
+      const dates = APP_DATA.key_dates || [];
+      document.getElementById('keyDatesList').innerHTML = dates.map(d => `
+        <div class="game-row">
+          <div>
+            <div style="font-weight:700;font-size:0.92rem;">${esc(d.title)}</div>
+            <div style="font-size:0.76rem;color:var(--muted);">${esc(d.note)}</div>
+          </div>
+          <div style="font-size:0.78rem;font-weight:800;color:var(--blue-bright);white-space:nowrap;">${esc(d.date)}</div>
+        </div>
+      `).join('');
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('./data/clippers_data.json?t=' + Date.now());
+        APP_DATA = await res.json();
+
+        const team = APP_DATA.team || {};
+        document.getElementById('teamRecord').textContent = team.record || '--';
+        document.getElementById('teamStreak').textContent = team.streak || '--';
+        document.getElementById('teamStanding').textContent = team.standing || 'LA Clippers • Daily Intel';
+        document.getElementById('dailyTldr').textContent = APP_DATA.daily_tldr || '';
+        document.getElementById('lastUpdated').textContent = 'Last scan: ' + (APP_DATA.last_updated_pt || 'Pending');
+
+        const potd = APP_DATA.picture_of_the_day || {};
+        document.getElementById('potdImg').src = potd.image_url || 'icon-512.png';
+        document.getElementById('potdCaption').textContent = potd.caption || 'LA Clippers';
+        document.getElementById('potdSource').textContent = potd.source ? 'Source: ' + potd.source : '';
+        document.getElementById('potdLink').href = potd.article_url || '#';
+
+        renderArticles();
+        renderPlayers();
+        renderTradesAndDates();
+      } catch (err) {
+        document.getElementById('dailyTldr').textContent = 'Could not load Clippers data yet. Make sure data/clippers_data.json is uploaded.';
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
