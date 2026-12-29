@@ -1,79 +1,1597 @@
 {
-  "last_updated_pt": "Waiting for first live scan \u2014 trigger 'Clippers HQ Scanner' in GitHub Actions!",
-  "last_updated_iso": "2026-12-28T20:00:00-08:00",
+  "last_updated_pt": "Dec 28, 2026 • 8:48 PM PST",
+  "last_updated_iso": "2026-12-28T20:48:15.464175-08:00",
   "team": {
     "name": "LA Clippers",
-    "record": "Live on first scan",
+    "record": "6-25",
     "standing": "Western Conference",
-    "streak": "--",
+    "streak": "L2",
     "next_game": {
-      "opponent": "Run first scan to load live schedule",
-      "date_pt": "Upcoming",
-      "is_home": true,
+      "opponent": "Indiana Pacers",
+      "opponent_abbr": "IND",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "date_iso": "2026-12-30T00:00Z",
+      "date_pt": "Tue Dec 29 • 4:00 PM PST",
+      "is_home": false,
+      "venue": "Gainbridge Fieldhouse",
+      "broadcast": "Local / League Pass",
       "is_rivalry": false,
-      "venue": "Intuit Dome"
+      "rivalry_label": ""
     }
   },
-  "daily_tldr": "Your Clippers HQ scanner is installed! Go to your GitHub repo -> Actions tab -> click 'Clippers HQ Scanner' -> 'Run workflow' to pull today's live Clippers news, Gemini AI summaries, player stats, and Picture of the Day.",
+  "daily_tldr": "Latest Clippers headlines loaded. Check Gemini API key in GitHub Secrets for full AI summaries.",
   "picture_of_the_day": {
-    "image_url": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
-    "caption": "Clippers HQ Ready \u2014 Live Picture of the Day will auto-update on your first scan.",
-    "source": "Clippers HQ",
-    "article_url": "https://www.espn.com/nba/team/_/name/lac/la-clippers"
+    "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910213.png?templateId=espn.applewatch.awayhome.1",
+    "caption": "Los Angeles faces Indiana on 4-game road skid",
+    "source": "ESPN",
+    "article_url": "http://www.espn.com/nba/preview?gameId=401910213"
   },
   "articles": [
     {
-      "title": "Welcome to Clippers HQ \u2014 How Your 7x-Daily Briefing Works",
-      "source": "Clippers HQ Setup",
-      "published": "Just now",
+      "title": "Los Angeles faces Indiana on 4-game road skid",
+      "source": "ESPN",
+      "published": "2026-12-28T07:04:48Z",
       "category": "Game Recap",
       "is_breaking": false,
-      "summary": "Every day at 5am, 9am, 12pm, 3pm, 5pm, 8pm, and 9pm PT, your private GitHub scanner checks ESPN, Clips Nation, HoopsHype, CBS Sports, Yahoo, and Clippers beat writers. Gemini AI filters out the noise and drops the top 5-10 stories right here.",
-      "why_it_matters": "You stay 100% locked in on trades, injuries, player development, and Intuit Dome storylines in under 2 minutes.",
-      "url": "https://www.espn.com/nba/team/_/name/lac/la-clippers",
-      "image_url": ""
-    }
-  ],
-  "trade_buzz": [
+      "summary": "Los Angeles Clippers (6-25, 14th in the Western Conference) vs. Indiana Pacers (14-18, ninth in the Eastern Conference)",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "http://www.espn.com/nba/preview?gameId=401910213",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910213.png?templateId=espn.applewatch.awayhome.1"
+    },
     {
-      "headline": "Live Trade Rumor Tracker Standing By",
-      "heat": "Medium",
-      "summary": "Once your first scan runs, Gemini AI will track Clippers trade rumors, expiring contracts, draft assets, and potential targets leading up to the NBA Trade Deadline.",
-      "players_mentioned": [
-        "Roster Scan Pending"
-      ]
+      "title": "Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117",
+      "source": "ESPN",
+      "published": "2026-12-28T04:35:32Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "— Tyrese Maxey scored a season-high 39 points, hitting a season-best seven 3-pointers, and the Philadelphia 76ers without LeBron James beat the short-handed yet scrappy Los Angeles Clippers 119-117 on Sunday night.",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910205",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "title": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
+      "source": "ESPN",
+      "published": "2026-12-28T04:45:14Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "https://www.espn.com/video/clip/_/id/50897904/game-highlights",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/6383056e-679c-4cbe-9046-cdc4f40fce6e/6383056e-679c-4cbe-9046-cdc4f40fce6e.jpg"
+    },
+    {
+      "title": "Lopez and Los Angeles take on the 76ers in non-conference play",
+      "source": "ESPN",
+      "published": "2026-12-27T07:43:32Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "http://www.espn.com/nba/preview?gameId=401910205",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "title": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
+      "source": "ESPN",
+      "published": "2026-12-27T06:13:33Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "— Cam Spencer scored 20 points with 11 assists and Taylor Hendricks added a career high 23 points off the bench as the Memphis Grizzlies continued their road prowess with a 122-100 victory over the Los Angeles Clippers on Saturday night.",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910194",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910194.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "title": "Memphis Grizzlies vs. LA Clippers: Game Highlights",
+      "source": "ESPN",
+      "published": "2026-12-27T06:06:13Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "Memphis Grizzlies vs. LA Clippers: Game Highlights",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "https://www.espn.com/video/clip/_/id/50889567/game-highlights",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/bbad1077-78dd-4e3b-bd4e-6f33929715e7/bbad1077-78dd-4e3b-bd4e-6f33929715e7.jpg"
+    },
+    {
+      "title": "NBA Christmas Day matchups that lived up to the hype",
+      "source": "ESPN",
+      "published": "2026-12-25T16:56:07Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype",
+      "image_url": "https://a.espncdn.com/photo/2025/1224/r1593409_608x342_16-9.jpg"
+    },
+    {
+      "title": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
+      "source": "ESPN",
+      "published": "2026-12-25T16:56:42Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys",
+      "image_url": "https://a.espncdn.com/photo/2022/1222/r1109620_608x342_16-9.jpg"
     }
   ],
+  "trade_buzz": [],
   "dev_spotlight": {
-    "player": "Young Core & Rotation Watch",
-    "summary": "Your first scan will analyze recent minutes, shooting efficiency, and role changes to highlight which Clippers are stepping up."
+    "player": "Clippers Roster",
+    "summary": "Live stats updated from ESPN."
   },
-  "players": [],
-  "upcoming_games": [],
+  "players": [
+    {
+      "id": "4396907",
+      "name": "Darius Garland",
+      "position": "G",
+      "jersey": "10",
+      "age": 26,
+      "height": "6' 1\"",
+      "weight": "192 lbs",
+      "experience": "8 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png",
+      "salary": "$42.2M",
+      "status": "Day-To-Day",
+      "injury_note": "",
+      "stats": {
+        "ppg": 18.9,
+        "rpg": 2.0,
+        "apg": 6.8,
+        "spg": 0.8,
+        "bpg": 0.2,
+        "fg_pct": 46.8,
+        "fg3_pct": 0.0,
+        "ft_pct": 84.5,
+        "mpg": 31.4,
+        "gp": 28
+      },
+      "last5": [
+        {
+          "opp": "SA",
+          "pts": 28,
+          "reb": 0,
+          "ast": 7,
+          "min": 38
+        },
+        {
+          "opp": "CHA",
+          "pts": 10,
+          "reb": 0,
+          "ast": 6,
+          "min": 23
+        },
+        {
+          "opp": "MIA",
+          "pts": 16,
+          "reb": 0,
+          "ast": 7,
+          "min": 27
+        },
+        {
+          "opp": "IND",
+          "pts": 18,
+          "reb": 0,
+          "ast": 13,
+          "min": 37
+        },
+        {
+          "opp": "GS",
+          "pts": 2,
+          "reb": 0,
+          "ast": 2,
+          "min": 8
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $42.2M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "3913176",
+      "name": "Brandon Ingram",
+      "position": "F",
+      "jersey": "7",
+      "age": 29,
+      "height": "6' 8\"",
+      "weight": "190 lbs",
+      "experience": "11 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3913176.png",
+      "salary": "$40.0M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 16.1,
+        "rpg": 4.4,
+        "apg": 3.9,
+        "spg": 0.8,
+        "bpg": 0.5,
+        "fg_pct": 40.4,
+        "fg3_pct": 0.0,
+        "ft_pct": 88.5,
+        "mpg": 29.6,
+        "gp": 14
+      },
+      "last5": [
+        {
+          "opp": "MIA",
+          "pts": 5,
+          "reb": 0,
+          "ast": 3,
+          "min": 9
+        },
+        {
+          "opp": "IND",
+          "pts": 22,
+          "reb": 0,
+          "ast": 2,
+          "min": 30
+        },
+        {
+          "opp": "DEN",
+          "pts": 6,
+          "reb": 0,
+          "ast": 0,
+          "min": 24
+        },
+        {
+          "opp": "GS",
+          "pts": 11,
+          "reb": 0,
+          "ast": 6,
+          "min": 36
+        },
+        {
+          "opp": "MEM",
+          "pts": 19,
+          "reb": 0,
+          "ast": 0,
+          "min": 29
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $40.0M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "3448",
+      "name": "Brook Lopez",
+      "position": "C",
+      "jersey": "11",
+      "age": 38,
+      "height": "7' 1\"",
+      "weight": "282 lbs",
+      "experience": "19 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3448.png",
+      "salary": "$8.8M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 13.5,
+        "rpg": 5.0,
+        "apg": 1.6,
+        "spg": 0.6,
+        "bpg": 0.9,
+        "fg_pct": 50.3,
+        "fg3_pct": 0.0,
+        "ft_pct": 77.2,
+        "mpg": 24.2,
+        "gp": 31
+      },
+      "last5": [
+        {
+          "opp": "IND",
+          "pts": 21,
+          "reb": 0,
+          "ast": 1,
+          "min": 28
+        },
+        {
+          "opp": "DEN",
+          "pts": 12,
+          "reb": 0,
+          "ast": 1,
+          "min": 20
+        },
+        {
+          "opp": "GS",
+          "pts": 18,
+          "reb": 0,
+          "ast": 3,
+          "min": 22
+        },
+        {
+          "opp": "MEM",
+          "pts": 14,
+          "reb": 0,
+          "ast": 0,
+          "min": 22
+        },
+        {
+          "opp": "PHI",
+          "pts": 21,
+          "reb": 0,
+          "ast": 2,
+          "min": 35
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $8.8M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "5254165",
+      "name": "Keaton Wagler",
+      "position": "G",
+      "jersey": "1",
+      "age": 19,
+      "height": "6' 5\"",
+      "weight": "188 lbs",
+      "experience": "Rookie",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
+      "salary": "Standard NBA Contract",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 11.3,
+        "rpg": 3.5,
+        "apg": 2.5,
+        "spg": 0.6,
+        "bpg": 0.1,
+        "fg_pct": 32.7,
+        "fg3_pct": 0.0,
+        "ft_pct": 86.7,
+        "mpg": 21.5,
+        "gp": 30
+      },
+      "last5": [
+        {
+          "opp": "MIA",
+          "pts": 20,
+          "reb": 0,
+          "ast": 1,
+          "min": 24
+        },
+        {
+          "opp": "IND",
+          "pts": 9,
+          "reb": 0,
+          "ast": 2,
+          "min": 28
+        },
+        {
+          "opp": "DEN",
+          "pts": 7,
+          "reb": 0,
+          "ast": 2,
+          "min": 31
+        },
+        {
+          "opp": "MEM",
+          "pts": 7,
+          "reb": 0,
+          "ast": 1,
+          "min": 17
+        },
+        {
+          "opp": "PHI",
+          "pts": 19,
+          "reb": 0,
+          "ast": 5,
+          "min": 24
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: Standard NBA Contract. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "3064290",
+      "name": "Aaron Gordon",
+      "position": "F",
+      "jersey": "32",
+      "age": 31,
+      "height": "6' 8\"",
+      "weight": "235 lbs",
+      "experience": "13 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
+      "salary": "$33.7M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 10.6,
+        "rpg": 5.1,
+        "apg": 2.6,
+        "spg": 0.7,
+        "bpg": 0.5,
+        "fg_pct": 41.3,
+        "fg3_pct": 0.0,
+        "ft_pct": 79.5,
+        "mpg": 28.0,
+        "gp": 27
+      },
+      "last5": [
+        {
+          "opp": "POR",
+          "pts": 8,
+          "reb": 0,
+          "ast": 2,
+          "min": 27
+        },
+        {
+          "opp": "DEN",
+          "pts": 13,
+          "reb": 0,
+          "ast": 1,
+          "min": 23
+        },
+        {
+          "opp": "GS",
+          "pts": 19,
+          "reb": 0,
+          "ast": 5,
+          "min": 32
+        },
+        {
+          "opp": "MEM",
+          "pts": 10,
+          "reb": 0,
+          "ast": 3,
+          "min": 22
+        },
+        {
+          "opp": "PHI",
+          "pts": 13,
+          "reb": 0,
+          "ast": 7,
+          "min": 30
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $33.7M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "4396818",
+      "name": "Jordan Miller",
+      "position": "G",
+      "jersey": "22",
+      "age": 26,
+      "height": "6' 5\"",
+      "weight": "194 lbs",
+      "experience": "4 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396818.png",
+      "salary": "$2.5M",
+      "status": "Out",
+      "injury_note": "",
+      "stats": {
+        "ppg": 10.0,
+        "rpg": 3.0,
+        "apg": 2.3,
+        "spg": 0.8,
+        "bpg": 0.2,
+        "fg_pct": 53.1,
+        "fg3_pct": 0.0,
+        "ft_pct": 77.7,
+        "mpg": 22.1,
+        "gp": 60
+      },
+      "last5": [
+        {
+          "opp": "DAL",
+          "pts": 4,
+          "reb": 0,
+          "ast": 1,
+          "min": 16
+        },
+        {
+          "opp": "OKC",
+          "pts": 16,
+          "reb": 0,
+          "ast": 6,
+          "min": 30
+        },
+        {
+          "opp": "POR",
+          "pts": 15,
+          "reb": 0,
+          "ast": 0,
+          "min": 32
+        },
+        {
+          "opp": "GS",
+          "pts": 14,
+          "reb": 0,
+          "ast": 6,
+          "min": 29
+        },
+        {
+          "opp": "GS",
+          "pts": 5,
+          "reb": 0,
+          "ast": 2,
+          "min": 15
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $2.5M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "4065778",
+      "name": "Max Strus",
+      "position": "G",
+      "jersey": "31",
+      "age": 30,
+      "height": "6' 5\"",
+      "weight": "215 lbs",
+      "experience": "8 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
+      "salary": "$16.7M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 8.4,
+        "rpg": 4.6,
+        "apg": 2.8,
+        "spg": 0.8,
+        "bpg": 0.0,
+        "fg_pct": 36.8,
+        "fg3_pct": 0.0,
+        "ft_pct": 82.6,
+        "mpg": 25.2,
+        "gp": 25
+      },
+      "last5": [
+        {
+          "opp": "IND",
+          "pts": 25,
+          "reb": 0,
+          "ast": 2,
+          "min": 36
+        },
+        {
+          "opp": "DEN",
+          "pts": 5,
+          "reb": 0,
+          "ast": 1,
+          "min": 20
+        },
+        {
+          "opp": "GS",
+          "pts": 18,
+          "reb": 0,
+          "ast": 4,
+          "min": 37
+        },
+        {
+          "opp": "MEM",
+          "pts": 5,
+          "reb": 0,
+          "ast": 2,
+          "min": 20
+        },
+        {
+          "opp": "PHI",
+          "pts": 11,
+          "reb": 0,
+          "ast": 4,
+          "min": 33
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $16.7M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "6580",
+      "name": "Bradley Beal",
+      "position": "G",
+      "jersey": "3",
+      "age": 33,
+      "height": "6' 4\"",
+      "weight": "207 lbs",
+      "experience": "15 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6580.png",
+      "salary": "$5.6M",
+      "status": "Out",
+      "injury_note": "",
+      "stats": {
+        "ppg": 8.2,
+        "rpg": 0.8,
+        "apg": 1.7,
+        "spg": 0.5,
+        "bpg": 0.0,
+        "fg_pct": 37.5,
+        "fg3_pct": 0.0,
+        "ft_pct": 75.0,
+        "mpg": 20.2,
+        "gp": 6
+      },
+      "last5": [
+        {
+          "opp": "PHX",
+          "pts": 6,
+          "reb": 0,
+          "ast": 2,
+          "min": 20
+        },
+        {
+          "opp": "NO",
+          "pts": 9,
+          "reb": 0,
+          "ast": 2,
+          "min": 21
+        },
+        {
+          "opp": "MIA",
+          "pts": 12,
+          "reb": 0,
+          "ast": 2,
+          "min": 20
+        },
+        {
+          "opp": "PHX",
+          "pts": 5,
+          "reb": 0,
+          "ast": 1,
+          "min": 20
+        },
+        {
+          "opp": "PHX",
+          "pts": 12,
+          "reb": 0,
+          "ast": 3,
+          "min": 20
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $5.6M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "4432170",
+      "name": "Isaiah Jackson",
+      "position": "F",
+      "jersey": "23",
+      "age": 24,
+      "height": "6' 8\"",
+      "weight": "205 lbs",
+      "experience": "6 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432170.png",
+      "salary": "$7.0M",
+      "status": "Out",
+      "injury_note": "",
+      "stats": {
+        "ppg": 7.1,
+        "rpg": 4.5,
+        "apg": 1.5,
+        "spg": 1.1,
+        "bpg": 0.8,
+        "fg_pct": 60.6,
+        "fg3_pct": 0.0,
+        "ft_pct": 61.1,
+        "mpg": 16.1,
+        "gp": 26
+      },
+      "last5": [
+        {
+          "opp": "HOU",
+          "pts": 7,
+          "reb": 0,
+          "ast": 0,
+          "min": 11
+        },
+        {
+          "opp": "SA",
+          "pts": 6,
+          "reb": 0,
+          "ast": 2,
+          "min": 25
+        },
+        {
+          "opp": "CHA",
+          "pts": 4,
+          "reb": 0,
+          "ast": 3,
+          "min": 17
+        },
+        {
+          "opp": "MIA",
+          "pts": 2,
+          "reb": 0,
+          "ast": 0,
+          "min": 3
+        },
+        {
+          "opp": "IND",
+          "pts": 0,
+          "reb": 0,
+          "ast": 0,
+          "min": 8
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $7.0M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "4702352",
+      "name": "Kobe Sanders",
+      "position": "G",
+      "jersey": "4",
+      "age": 24,
+      "height": "6' 8\"",
+      "weight": "207 lbs",
+      "experience": "2 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png",
+      "salary": "$2.2M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 7.0,
+        "rpg": 2.2,
+        "apg": 1.6,
+        "spg": 0.7,
+        "bpg": 0.1,
+        "fg_pct": 39.9,
+        "fg3_pct": 0.0,
+        "ft_pct": 89.3,
+        "mpg": 19.7,
+        "gp": 30
+      },
+      "last5": [
+        {
+          "opp": "IND",
+          "pts": 9,
+          "reb": 0,
+          "ast": 2,
+          "min": 29
+        },
+        {
+          "opp": "DEN",
+          "pts": 4,
+          "reb": 0,
+          "ast": 2,
+          "min": 19
+        },
+        {
+          "opp": "GS",
+          "pts": 16,
+          "reb": 0,
+          "ast": 0,
+          "min": 26
+        },
+        {
+          "opp": "MEM",
+          "pts": 4,
+          "reb": 0,
+          "ast": 2,
+          "min": 18
+        },
+        {
+          "opp": "PHI",
+          "pts": 15,
+          "reb": 0,
+          "ast": 1,
+          "min": 29
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $2.2M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "5106258",
+      "name": "Gradey Dick",
+      "position": "G",
+      "jersey": "9",
+      "age": 23,
+      "height": "6' 7\"",
+      "weight": "200 lbs",
+      "experience": "4 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106258.png",
+      "salary": "$7.1M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 6.5,
+        "rpg": 3.3,
+        "apg": 0.9,
+        "spg": 0.6,
+        "bpg": 0.1,
+        "fg_pct": 46.4,
+        "fg3_pct": 0.0,
+        "ft_pct": 74.2,
+        "mpg": 15.4,
+        "gp": 24
+      },
+      "last5": [
+        {
+          "opp": "IND",
+          "pts": 5,
+          "reb": 0,
+          "ast": 2,
+          "min": 17
+        },
+        {
+          "opp": "DEN",
+          "pts": 2,
+          "reb": 0,
+          "ast": 3,
+          "min": 19
+        },
+        {
+          "opp": "GS",
+          "pts": 5,
+          "reb": 0,
+          "ast": 3,
+          "min": 13
+        },
+        {
+          "opp": "MEM",
+          "pts": 7,
+          "reb": 0,
+          "ast": 2,
+          "min": 20
+        },
+        {
+          "opp": "PHI",
+          "pts": 14,
+          "reb": 0,
+          "ast": 0,
+          "min": 21
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $7.1M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "5108024",
+      "name": "Yanic Konan Niederhauser",
+      "position": "C",
+      "jersey": "14",
+      "age": 23,
+      "height": "6' 11\"",
+      "weight": "242 lbs",
+      "experience": "2 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png",
+      "salary": "$2.9M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 5.9,
+        "rpg": 3.9,
+        "apg": 0.4,
+        "spg": 0.2,
+        "bpg": 0.8,
+        "fg_pct": 54.8,
+        "fg3_pct": 0.0,
+        "ft_pct": 60.0,
+        "mpg": 14.5,
+        "gp": 10
+      },
+      "last5": [
+        {
+          "opp": "MIA",
+          "pts": 9,
+          "reb": 0,
+          "ast": 0,
+          "min": 20
+        },
+        {
+          "opp": "DEN",
+          "pts": 10,
+          "reb": 0,
+          "ast": 0,
+          "min": 20
+        },
+        {
+          "opp": "GS",
+          "pts": 8,
+          "reb": 0,
+          "ast": 0,
+          "min": 15
+        },
+        {
+          "opp": "MEM",
+          "pts": 7,
+          "reb": 0,
+          "ast": 2,
+          "min": 14
+        },
+        {
+          "opp": "PHI",
+          "pts": 9,
+          "reb": 0,
+          "ast": 0,
+          "min": 13
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $2.9M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "5075626",
+      "name": "Baba Miller",
+      "position": "F",
+      "jersey": "18",
+      "age": 22,
+      "height": "6' 11\"",
+      "weight": "208 lbs",
+      "experience": "Rookie",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5075626.png",
+      "salary": "Standard NBA Contract",
+      "status": "Day-To-Day",
+      "injury_note": "",
+      "stats": {
+        "ppg": 5.2,
+        "rpg": 2.9,
+        "apg": 1.1,
+        "spg": 0.4,
+        "bpg": 0.7,
+        "fg_pct": 52.4,
+        "fg3_pct": 0.0,
+        "ft_pct": 74.5,
+        "mpg": 12.4,
+        "gp": 25
+      },
+      "last5": [
+        {
+          "opp": "MIA",
+          "pts": 7,
+          "reb": 0,
+          "ast": 3,
+          "min": 31
+        },
+        {
+          "opp": "IND",
+          "pts": 15,
+          "reb": 0,
+          "ast": 3,
+          "min": 26
+        },
+        {
+          "opp": "DEN",
+          "pts": 7,
+          "reb": 0,
+          "ast": 4,
+          "min": 23
+        },
+        {
+          "opp": "GS",
+          "pts": 11,
+          "reb": 0,
+          "ast": 3,
+          "min": 27
+        },
+        {
+          "opp": "MEM",
+          "pts": 10,
+          "reb": 0,
+          "ast": 0,
+          "min": 30
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: Standard NBA Contract. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "4398390",
+      "name": "Jalen Pickett",
+      "position": "G",
+      "jersey": "21",
+      "age": 27,
+      "height": "6' 2\"",
+      "weight": "202 lbs",
+      "experience": "4 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4398390.png",
+      "salary": "$2.4M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 3.8,
+        "rpg": 1.0,
+        "apg": 2.5,
+        "spg": 0.5,
+        "bpg": 0.1,
+        "fg_pct": 37.2,
+        "fg3_pct": 0.0,
+        "ft_pct": 60.0,
+        "mpg": 11.4,
+        "gp": 11
+      },
+      "last5": [
+        {
+          "opp": "MIA",
+          "pts": 8,
+          "reb": 0,
+          "ast": 3,
+          "min": 12
+        },
+        {
+          "opp": "DEN",
+          "pts": 5,
+          "reb": 0,
+          "ast": 5,
+          "min": 23
+        },
+        {
+          "opp": "GS",
+          "pts": 6,
+          "reb": 0,
+          "ast": 5,
+          "min": 17
+        },
+        {
+          "opp": "MEM",
+          "pts": 7,
+          "reb": 0,
+          "ast": 7,
+          "min": 25
+        },
+        {
+          "opp": "PHI",
+          "pts": 6,
+          "reb": 0,
+          "ast": 3,
+          "min": 21
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $2.4M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "5105832",
+      "name": "Nick Martinelli",
+      "position": "F",
+      "jersey": "12",
+      "age": 22,
+      "height": "6' 7\"",
+      "weight": "224 lbs",
+      "experience": "Rookie",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105832.png",
+      "salary": "Standard NBA Contract",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 3.2,
+        "rpg": 1.6,
+        "apg": 0.5,
+        "spg": 0.0,
+        "bpg": 0.1,
+        "fg_pct": 57.1,
+        "fg3_pct": 0.0,
+        "ft_pct": 50.0,
+        "mpg": 5.5,
+        "gp": 11
+      },
+      "last5": [
+        {
+          "opp": "CHA",
+          "pts": 0,
+          "reb": 0,
+          "ast": 0,
+          "min": 3
+        },
+        {
+          "opp": "MIA",
+          "pts": 4,
+          "reb": 0,
+          "ast": 3,
+          "min": 11
+        },
+        {
+          "opp": "DEN",
+          "pts": 6,
+          "reb": 0,
+          "ast": 0,
+          "min": 9
+        },
+        {
+          "opp": "MEM",
+          "pts": 6,
+          "reb": 0,
+          "ast": 0,
+          "min": 7
+        },
+        {
+          "opp": "PHI",
+          "pts": 2,
+          "reb": 0,
+          "ast": 0,
+          "min": 5
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: Standard NBA Contract. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "4845363",
+      "name": "Cam Christie",
+      "position": "G",
+      "jersey": "24",
+      "age": 21,
+      "height": "6' 5\"",
+      "weight": "190 lbs",
+      "experience": "3 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4845363.png",
+      "salary": "$2.3M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 2.9,
+        "rpg": 0.7,
+        "apg": 0.7,
+        "spg": 0.2,
+        "bpg": 0.1,
+        "fg_pct": 36.6,
+        "fg3_pct": 0.0,
+        "ft_pct": 66.7,
+        "mpg": 8.1,
+        "gp": 14
+      },
+      "last5": [
+        {
+          "opp": "MIA",
+          "pts": 7,
+          "reb": 0,
+          "ast": 2,
+          "min": 15
+        },
+        {
+          "opp": "DEN",
+          "pts": 11,
+          "reb": 0,
+          "ast": 1,
+          "min": 9
+        },
+        {
+          "opp": "GS",
+          "pts": 0,
+          "reb": 0,
+          "ast": 1,
+          "min": 6
+        },
+        {
+          "opp": "MEM",
+          "pts": 2,
+          "reb": 0,
+          "ast": 1,
+          "min": 9
+        },
+        {
+          "opp": "PHI",
+          "pts": 7,
+          "reb": 0,
+          "ast": 3,
+          "min": 30
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $2.3M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    },
+    {
+      "id": "4431690",
+      "name": "Zeke Nnaji",
+      "position": "F",
+      "jersey": "22",
+      "age": 25,
+      "height": "6' 10\"",
+      "weight": "240 lbs",
+      "experience": "7 yrs",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png",
+      "salary": "$7.5M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 2.1,
+        "rpg": 0.8,
+        "apg": 0.1,
+        "spg": 0.3,
+        "bpg": 0.3,
+        "fg_pct": 44.4,
+        "fg3_pct": 0.0,
+        "ft_pct": 66.7,
+        "mpg": 3.9,
+        "gp": 8
+      },
+      "last5": [
+        {
+          "opp": "DET",
+          "pts": 0,
+          "reb": 0,
+          "ast": 1,
+          "min": 3
+        },
+        {
+          "opp": "PHI",
+          "pts": 2,
+          "reb": 0,
+          "ast": 0,
+          "min": 4
+        },
+        {
+          "opp": "GS",
+          "pts": 3,
+          "reb": 0,
+          "ast": 0,
+          "min": 4
+        },
+        {
+          "opp": "UTAH",
+          "pts": 2,
+          "reb": 0,
+          "ast": 0,
+          "min": 3
+        },
+        {
+          "opp": "MEM",
+          "pts": 2,
+          "reb": 0,
+          "ast": 0,
+          "min": 7
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Awaiting Gemini AI analysis.",
+        "development_watch": "Tracking recent minutes and role evolution.",
+        "trade_and_contract": "Current deal: $7.5M. Monitoring league chatter.",
+        "ratings": {
+          "offense": 72,
+          "defense": 72,
+          "playmaking": 68,
+          "dev_upside": 70,
+          "trade_buzz": 25
+        }
+      }
+    }
+  ],
+  "upcoming_games": [
+    {
+      "opponent": "Indiana Pacers",
+      "opponent_abbr": "IND",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "date_iso": "2026-12-30T00:00Z",
+      "date_pt": "Tue Dec 29 • 4:00 PM PST",
+      "is_home": false,
+      "venue": "Gainbridge Fieldhouse",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Cleveland Cavaliers",
+      "opponent_abbr": "CLE",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "date_iso": "2026-12-31T20:00Z",
+      "date_pt": "Thu Dec 31 • 12:00 PM PST",
+      "is_home": false,
+      "venue": "Rocket Arena",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Toronto Raptors",
+      "opponent_abbr": "TOR",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+      "date_iso": "2027-01-02T00:30Z",
+      "date_pt": "Fri Jan 1 • 4:30 PM PST",
+      "is_home": false,
+      "venue": "Scotiabank Arena",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Washington Wizards",
+      "opponent_abbr": "WSH",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "date_iso": "2027-01-04T00:00Z",
+      "date_pt": "Sun Jan 3 • 4:00 PM PST",
+      "is_home": false,
+      "venue": "Capital One Arena",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Orlando Magic",
+      "opponent_abbr": "ORL",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "date_iso": "2027-01-06T00:00Z",
+      "date_pt": "Tue Jan 5 • 4:00 PM PST",
+      "is_home": false,
+      "venue": "Kia Center",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Milwaukee Bucks",
+      "opponent_abbr": "MIL",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+      "date_iso": "2027-01-08T01:00Z",
+      "date_pt": "Thu Jan 7 • 5:00 PM PST",
+      "is_home": false,
+      "venue": "Fiserv Forum",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Boston Celtics",
+      "opponent_abbr": "BOS",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "date_iso": "2027-01-10T03:30Z",
+      "date_pt": "Sat Jan 9 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Los Angeles Lakers",
+      "opponent_abbr": "LAL",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+      "date_iso": "2027-01-12T03:30Z",
+      "date_pt": "Mon Jan 11 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": true,
+      "rivalry_label": "Lakers (LA Rivalry)"
+    },
+    {
+      "opponent": "Sacramento Kings",
+      "opponent_abbr": "SAC",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+      "date_iso": "2027-01-15T03:00Z",
+      "date_pt": "Thu Jan 14 • 7:00 PM PST",
+      "is_home": false,
+      "venue": "Golden 1 Center",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": true,
+      "rivalry_label": "Kings (Pacific Rival)"
+    },
+    {
+      "opponent": "Orlando Magic",
+      "opponent_abbr": "ORL",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "date_iso": "2027-01-16T03:30Z",
+      "date_pt": "Fri Jan 15 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Phoenix Suns",
+      "opponent_abbr": "PHX",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+      "date_iso": "2027-01-19T03:30Z",
+      "date_pt": "Mon Jan 18 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": true,
+      "rivalry_label": "Suns (Pacific Rival)"
+    },
+    {
+      "opponent": "Utah Jazz",
+      "opponent_abbr": "UTAH",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+      "date_iso": "2027-01-21T02:00Z",
+      "date_pt": "Wed Jan 20 • 6:00 PM PST",
+      "is_home": false,
+      "venue": "Delta Center",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "Washington Wizards",
+      "opponent_abbr": "WSH",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "date_iso": "2027-01-23T03:30Z",
+      "date_pt": "Fri Jan 22 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    },
+    {
+      "opponent": "New York Knicks",
+      "opponent_abbr": "NY",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+      "date_iso": "2027-01-25T00:00Z",
+      "date_pt": "Sun Jan 24 • 4:00 PM PST",
+      "is_home": false,
+      "venue": "Madison Square Garden",
+      "broadcast": "Local / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": ""
+    }
+  ],
   "key_dates": [
     {
       "title": "NBA Trade Deadline",
       "date": "2027-02-04",
       "tag": "Trades",
-      "note": "12:00 PM PT \u2014 Final buzzer for mid-season roster moves."
+      "note": "12:00 PM PT — Final buzzer for mid-season roster moves."
     },
     {
       "title": "NBA All-Star Weekend",
       "date": "2027-02-19",
       "tag": "Milestone",
-      "note": "Mid-season break & player rest window."
+      "note": "Mid-season break & rest window."
     },
     {
       "title": "Regular Season Finale",
       "date": "2027-04-11",
       "tag": "Playoffs",
-      "note": "Final seeding locked for Western Conference."
+      "note": "Final Western Conference seeding locked."
     },
     {
       "title": "NBA Play-In Tournament",
       "date": "2027-04-13",
       "tag": "Playoffs",
-      "note": "Seeds 7-10 battle for final playoff spots."
+      "note": "Seeds 7–10 battle for final playoff spots."
     },
     {
       "title": "NBA Playoffs Begin",
