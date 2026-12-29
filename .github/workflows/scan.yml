@@ -1,0 +1,36 @@
+name: Clippers HQ Scanner
+
+on:
+  schedule:
+    # 5am, 9am, 12pm, 3pm, 5pm, 8pm, 9pm PST (UTC-8)
+    - cron: '0 1,4,5,13,17,20,23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Clippers HQ Scanner
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python scripts/scan.py
+
+      - name: Commit updated Clippers data
+        run: |
+          git config user.name "Clippers HQ Bot"
+          git config user.email "bot@clippers-hq.local"
+          git add data/
+          git diff --staged --quiet || git commit -m "Update Clippers HQ briefing"
+          git push
