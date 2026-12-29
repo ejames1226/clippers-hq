@@ -5,6 +5,11 @@ on:
     # 5am, 9am, 12pm, 3pm, 5pm, 8pm, 9pm PST (UTC-8)
     - cron: '0 1,4,5,13,17,20,23 * * *'
   workflow_dispatch:
+    inputs:
+      test_push:
+        description: 'Send a test native notification to your phone (true/false)'
+        required: false
+        default: 'false'
 
 permissions:
   contents: write
@@ -21,10 +26,16 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install Web Push dependency
+        run: pip install --quiet pywebpush
+
       - name: Run Clippers HQ Scanner
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
+          TEST_PUSH: ${{ github.event.inputs.test_push }}
         run: python scripts/scan.py
 
       - name: Commit updated Clippers data
