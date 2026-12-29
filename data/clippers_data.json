@@ -1,6 +1,6 @@
 {
-  "last_updated_pt": "Dec 28, 2026 • 8:55 PM PST",
-  "last_updated_iso": "2026-12-28T20:55:37.496277-08:00",
+  "last_updated_pt": "Dec 28, 2026 • 9:06 PM PST",
+  "last_updated_iso": "2026-12-28T21:06:02.359855-08:00",
   "team": {
     "name": "LA Clippers",
     "record": "6-25",
@@ -19,107 +19,115 @@
       "rivalry_label": ""
     }
   },
-  "daily_tldr": "Latest Clippers headlines loaded. Check Gemini API key in GitHub Secrets for full AI summaries.",
+  "daily_tldr": "The shorthanded Clippers continue to struggle, dropping tight back-to-back games against the Grizzlies and 76ers to fall to 6-25 on the season. Amidst the losses, recent addition Aaron Gordon and rookie Keaton Wagler are adjusting to key roles as the front office navigates a tough rebuilding phase.",
   "picture_of_the_day": {
-    "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910213.png?templateId=espn.applewatch.awayhome.1",
-    "caption": "Los Angeles faces Indiana on 4-game road skid",
+    "image_url": "https://a.espncdn.com/photo/2026/1224/r1763873_1296x729_16-9.jpg",
     "source": "ESPN",
-    "article_url": "http://www.espn.com/nba/preview?gameId=401910213"
+    "article_url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+    "caption": "Stephen Curry played through an elbow injury as the short-handed Clippers pulled off an impressive win against Golden State."
   },
   "articles": [
     {
-      "title": "Los Angeles faces Indiana on 4-game road skid",
+      "title": "Maxey erupts for 39 points as 76ers edge scrappy Clippers 119-117",
       "source": "ESPN",
-      "published": "2026-12-28T07:04:48Z",
+      "published": "2026-12-28",
       "category": "Game Recap",
       "is_breaking": false,
-      "summary": "Los Angeles Clippers (6-25, 14th in the Western Conference) vs. Indiana Pacers (14-18, ninth in the Eastern Conference)",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "http://www.espn.com/nba/preview?gameId=401910213",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910213.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "title": "Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117",
-      "source": "ESPN",
-      "published": "2026-12-28T04:35:32Z",
-      "category": "Game Recap",
-      "is_breaking": false,
-      "summary": "— Tyrese Maxey scored a season-high 39 points, hitting a season-best seven 3-pointers, and the Philadelphia 76ers without LeBron James beat the short-handed yet scrappy Los Angeles Clippers 119-117 on Sunday night.",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "breaking_reason": "",
+      "summary": "Tyrese Maxey scored a season-high 39 points with seven 3-pointers, lifting the 76ers past a short-handed Los Angeles squad. The gritty Clippers fought hard down the stretch but ultimately fell short on Sunday night.",
+      "why_it_matters": "Shows resilience from a depleted roster, but defensive lapses against elite guards continue to cost us close games.",
       "url": "http://www.espn.com/nba/recap?gameId=401910205",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
+      "title": "Grizzlies cruise past Clippers 122-100 behind Spencer and Hendricks",
       "source": "ESPN",
-      "published": "2026-12-28T04:45:14Z",
+      "published": "2026-12-27",
       "category": "Game Recap",
       "is_breaking": false,
-      "summary": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "https://www.espn.com/video/clip/_/id/50897904/game-highlights",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/6383056e-679c-4cbe-9046-cdc4f40fce6e/6383056e-679c-4cbe-9046-cdc4f40fce6e.jpg"
-    },
-    {
-      "title": "Lopez and Los Angeles take on the 76ers in non-conference play",
-      "source": "ESPN",
-      "published": "2026-12-27T07:43:32Z",
-      "category": "Game Recap",
-      "is_breaking": false,
-      "summary": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "http://www.espn.com/nba/preview?gameId=401910205",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "title": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
-      "source": "ESPN",
-      "published": "2026-12-27T06:13:33Z",
-      "category": "Game Recap",
-      "is_breaking": false,
-      "summary": "— Cam Spencer scored 20 points with 11 assists and Taylor Hendricks added a career high 23 points off the bench as the Memphis Grizzlies continued their road prowess with a 122-100 victory over the Los Angeles Clippers on Saturday night.",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "breaking_reason": "",
+      "summary": "Cam Spencer put up 20 points and 11 assists while Taylor Hendricks added a career-high 23 points off the bench as Memphis comfortably defeated Los Angeles on Saturday night.",
+      "why_it_matters": "Highlights our ongoing lack of depth and defensive resistance against high-powered bench units.",
       "url": "http://www.espn.com/nba/recap?gameId=401910194",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910194.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Memphis Grizzlies vs. LA Clippers: Game Highlights",
+      "title": "Clippers spoil Stephen Curry's milestone night for sixth win",
       "source": "ESPN",
-      "published": "2026-12-27T06:06:13Z",
+      "published": "2026-12-24",
       "category": "Game Recap",
-      "is_breaking": false,
-      "summary": "Memphis Grizzlies vs. LA Clippers: Game Highlights",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "https://www.espn.com/video/clip/_/id/50889567/game-highlights",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/bbad1077-78dd-4e3b-bd4e-6f33929715e7/bbad1077-78dd-4e3b-bd4e-6f33929715e7.jpg"
+      "is_breaking": true,
+      "breaking_reason": "Major rivalry win/upset spoiling Stephen Curry's milestone night.",
+      "summary": "Aaron Gordon chipped in 19 points in just his second game for Los Angeles as the Clippers spoiled Stephen Curry's milestone night with a 114-109 victory over the Golden State Warriors.",
+      "why_it_matters": "Proves what this team's ceiling looks like when Aaron Gordon is fully integrated and the defense locks in.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910186",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "NBA Christmas Day matchups that lived up to the hype",
-      "source": "ESPN",
-      "published": "2026-12-25T16:56:07Z",
-      "category": "Game Recap",
-      "is_breaking": false,
-      "summary": "The NBA on Christmas Day is one of the league's oldest traditions, with the game's biggest stars often clashing on the holiday.",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "https://www.espn.com/nba/story/_/id/43133002/nba-christmas-day-matchups-lived-hype",
-      "image_url": "https://a.espncdn.com/photo/2025/1224/r1593409_608x342_16-9.jpg"
+      "title": "Aaron Gordon takes Nuggets trade personally ahead of future matchups",
+      "source": "CBS Sports",
+      "published": "2026-12-22",
+      "category": "Trades",
+      "is_breaking": true,
+      "breaking_reason": "Major recent trade acquisition expressing strong motivation against former team.",
+      "summary": "Aaron Gordon admitted he was caught off guard by the blockbuster trade to Los Angeles and is taking it personally, vowing to target Denver whenever they play.",
+      "why_it_matters": "Gives the Clippers a rugged, highly motivated forward who instantly shifts the toughness identity of the starting lineup.",
+      "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/ee15cbfb-7ae0-45d7-ba29-c0506c105c3f/gordon-getty.png"
     },
     {
-      "title": "NBA Christmas jerseys: Why they're gone and a look back at the classics",
-      "source": "ESPN",
-      "published": "2026-12-25T16:56:42Z",
-      "category": "Game Recap",
+      "title": "LA Clippers rookie Keaton Wagler shows growth as an NBA starter",
+      "source": "Yahoo Sports",
+      "published": "2026-12-28",
+      "category": "Player Dev",
       "is_breaking": false,
-      "summary": "For a brief moment, holiday sweaters turned into NBA jerseys and teams wore special Christmas gear.",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "https://www.espn.com/nba/story/_/id/35302687/what-happened-nba-christmas-jerseys",
-      "image_url": "https://a.espncdn.com/photo/2022/1222/r1109620_608x342_16-9.jpg"
+      "breaking_reason": "",
+      "summary": "Rookie Keaton Wagler is carving out valuable minutes and demonstrating noticeable developmental strides while holding down a starting role for the injury-plagued Clippers.",
+      "why_it_matters": "Securing reliable young rotation pieces is vital as the front office evaluates long-term pieces during a rebuilding season.",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWhFTmg5YUpKeDZ6SGwzZkNyNklXeWZyaFlpdVBQSVZydmNtUXJxdTh0TmxlVDg5LV9tVUdWUHZVSVZpRXM2Y3BiekIzMUlMWERPdzBFQ3NJZE12UVg5cTNtZ2N4dzNQQUk1VVlObjBSTklwaDhvcUpvS0NwaWt4aG82TTNIWVlOQnNSU1R3?oc=5",
+      "image_url": ""
+    },
+    {
+      "title": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
+      "source": "ESPN",
+      "published": "2026-12-23",
+      "category": "Breaking",
+      "is_breaking": false,
+      "breaking_reason": "",
+      "summary": "The organization recycled old fan-submitted jerseys from games earlier this season to handcraft over 5,000 holiday stockings for charity and local families.",
+      "why_it_matters": "A great community initiative that highlights the franchise's ongoing connection to its loyal fanbase.",
+      "url": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings",
+      "image_url": "https://a.espncdn.com/photo/2026/1223/r1763464_2_608x342_16-9.jpg"
     }
   ],
-  "trade_buzz": [],
+  "trade_buzz": [
+    {
+      "headline": "Aaron Gordon Integration and Long-term Fit",
+      "heat": "High",
+      "summary": "With Gordon recently acquired in the blockbuster trade from Denver, the front office is evaluating how his skillset anchors the frontcourt alongside the team's younger core.",
+      "players_mentioned": [
+        "Aaron Gordon"
+      ]
+    },
+    {
+      "headline": "Scanning the Market for Rebuilding Assets",
+      "heat": "Medium",
+      "summary": "Sitting at 6-25, the Clippers remain prime candidates to take calls on veteran contracts as they look to accumulate future draft capital ahead of the deadline.",
+      "players_mentioned": []
+    },
+    {
+      "headline": "DeMar DeRozan Waived by Nuggets After Short Stint",
+      "heat": "Low",
+      "summary": "Following Denver's roster shuffle that sent Gordon to LA, veteran DeMar DeRozan was recently waived by the Nuggets, sparking casual chatter regarding veteran buyout market additions.",
+      "players_mentioned": [
+        "DeMar DeRozan",
+        "Aaron Gordon"
+      ]
+    }
+  ],
   "dev_spotlight": {
-    "player": "Clippers Roster",
-    "summary": "Live stats updated from ESPN."
+    "player": "Keaton Wagler",
+    "summary": "The rookie guard is gaining invaluable reps as a starter amidst the team's injury crisis. His steady progression on both ends of the floor provides a bright spot in an otherwise challenging season."
   },
   "players": [
     {
