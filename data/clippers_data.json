@@ -1,12 +1,13 @@
 {
-  "last_updated_pt": "Dec 28, 2026 • 9:06 PM PST",
-  "last_updated_iso": "2026-12-28T21:06:02.359855-08:00",
+  "last_updated_pt": "Dec 28, 2026 • 9:48 PM PST",
+  "last_updated_iso": "2026-12-28T21:48:28.170119-08:00",
   "team": {
     "name": "LA Clippers",
     "record": "6-25",
     "standing": "Western Conference",
     "streak": "L2",
     "next_game": {
+      "event_id": "401910213",
       "opponent": "Indiana Pacers",
       "opponent_abbr": "IND",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
@@ -14,120 +15,106 @@
       "date_pt": "Tue Dec 29 • 4:00 PM PST",
       "is_home": false,
       "venue": "Gainbridge Fieldhouse",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     }
   },
-  "daily_tldr": "The shorthanded Clippers continue to struggle, dropping tight back-to-back games against the Grizzlies and 76ers to fall to 6-25 on the season. Amidst the losses, recent addition Aaron Gordon and rookie Keaton Wagler are adjusting to key roles as the front office navigates a tough rebuilding phase.",
+  "daily_tldr": "The struggling Clippers sit at 6-25 following a tight loss to the 76ers and are looking to bounce back against Indiana. Newcomer Aaron Gordon continues to adjust to his new squad after a blockbuster trade caught him off guard.",
   "picture_of_the_day": {
-    "image_url": "https://a.espncdn.com/photo/2026/1224/r1763873_1296x729_16-9.jpg",
+    "image_url": "https://a.espncdn.com/photo/2026/1222/r1763196_600x400_3-2.jpg",
+    "caption": "Aaron Gordon gets acclimated in Los Angeles following his blockbuster trade from Denver.",
     "source": "ESPN",
-    "article_url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
-    "caption": "Stephen Curry played through an elbow injury as the short-handed Clippers pulled off an impressive win against Golden State."
+    "article_url": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers"
   },
   "articles": [
     {
-      "title": "Maxey erupts for 39 points as 76ers edge scrappy Clippers 119-117",
+      "title": "Maxey Erupts for 39 as 76ers Edge Clippers 119-117",
       "source": "ESPN",
-      "published": "2026-12-28",
+      "published": "Dec 28",
       "category": "Game Recap",
       "is_breaking": false,
       "breaking_reason": "",
-      "summary": "Tyrese Maxey scored a season-high 39 points with seven 3-pointers, lifting the 76ers past a short-handed Los Angeles squad. The gritty Clippers fought hard down the stretch but ultimately fell short on Sunday night.",
-      "why_it_matters": "Shows resilience from a depleted roster, but defensive lapses against elite guards continue to cost us close games.",
+      "summary": "Tyrese Maxey torched the Clippers for a season-high 39 points and seven three-pointers on Sunday night. The short-handed Clippers fought hard down the stretch but ultimately fell short in the two-point thriller.",
+      "why_it_matters": "Shows fight from a depleted squad, but defensive lapses against elite guards continue to plague this 6-25 team.",
       "url": "http://www.espn.com/nba/recap?gameId=401910205",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Grizzlies cruise past Clippers 122-100 behind Spencer and Hendricks",
+      "title": "Grizzlies Cruise Past Clippers 122-100",
       "source": "ESPN",
-      "published": "2026-12-27",
+      "published": "Dec 27",
       "category": "Game Recap",
       "is_breaking": false,
       "breaking_reason": "",
-      "summary": "Cam Spencer put up 20 points and 11 assists while Taylor Hendricks added a career-high 23 points off the bench as Memphis comfortably defeated Los Angeles on Saturday night.",
-      "why_it_matters": "Highlights our ongoing lack of depth and defensive resistance against high-powered bench units.",
+      "summary": "Cam Spencer put up 20 points with 11 assists as the Memphis Grizzlies easily handled the Clippers on Saturday. Taylor Hendricks added a career-high 23 points off the bench for Memphis.",
+      "why_it_matters": "Highlights the massive talent and depth gap the Clippers currently face against upper-tier Western Conference opponents.",
       "url": "http://www.espn.com/nba/recap?gameId=401910194",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910194.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Clippers spoil Stephen Curry's milestone night for sixth win",
+      "title": "Clippers Spoil Curry's Milestone Night in Win",
       "source": "ESPN",
-      "published": "2026-12-24",
+      "published": "Dec 24",
       "category": "Game Recap",
-      "is_breaking": true,
-      "breaking_reason": "Major rivalry win/upset spoiling Stephen Curry's milestone night.",
-      "summary": "Aaron Gordon chipped in 19 points in just his second game for Los Angeles as the Clippers spoiled Stephen Curry's milestone night with a 114-109 victory over the Golden State Warriors.",
-      "why_it_matters": "Proves what this team's ceiling looks like when Aaron Gordon is fully integrated and the defense locks in.",
+      "is_breaking": false,
+      "breaking_reason": "",
+      "summary": "Aaron Gordon scored 19 points in just his second game for Los Angeles as the Clippers upset the Golden State Warriors 114-109. Stephen Curry returned with 32 points but played through a shooting elbow injury.",
+      "why_it_matters": "Proves that with Gordon in the fold, the Clippers can still pull off impressive upsets against marquee opponents.",
       "url": "http://www.espn.com/nba/recap?gameId=401910186",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910186.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Aaron Gordon takes Nuggets trade personally ahead of future matchups",
-      "source": "CBS Sports",
-      "published": "2026-12-22",
+      "title": "Aaron Gordon Caught Off Guard by Trade to LA",
+      "source": "ESPN",
+      "published": "Dec 22",
       "category": "Trades",
       "is_breaking": true,
-      "breaking_reason": "Major recent trade acquisition expressing strong motivation against former team.",
-      "summary": "Aaron Gordon admitted he was caught off guard by the blockbuster trade to Los Angeles and is taking it personally, vowing to target Denver whenever they play.",
-      "why_it_matters": "Gives the Clippers a rugged, highly motivated forward who instantly shifts the toughness identity of the starting lineup.",
-      "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/ee15cbfb-7ae0-45d7-ba29-c0506c105c3f/gordon-getty.png"
+      "breaking_reason": "Major blockbuster trade bringing a high-impact player to the struggling Clippers roster.",
+      "summary": "Aaron Gordon made his post-trade debut for Los Angeles following a blockbuster deal that he admitted caught him completely off guard. Gordon stated he took the trade personally and is looking forward to facing his former team.",
+      "why_it_matters": "Gordon instantly becomes a foundational piece of the frontcourt as the front office tries to reshape the roster.",
+      "url": "https://www.espn.com/nba/story/_/id/50857243/aaron-gordon-caught-guard-trade-clippers",
+      "image_url": "https://a.espncdn.com/photo/2026/1222/r1763196_600x400_3-2.jpg"
     },
     {
-      "title": "LA Clippers rookie Keaton Wagler shows growth as an NBA starter",
-      "source": "Yahoo Sports",
-      "published": "2026-12-28",
+      "title": "LA Turns Old Fan Jerseys Into Holiday Stockings",
+      "source": "ESPN",
+      "published": "Dec 23",
       "category": "Player Dev",
       "is_breaking": false,
       "breaking_reason": "",
-      "summary": "Rookie Keaton Wagler is carving out valuable minutes and demonstrating noticeable developmental strides while holding down a starting role for the injury-plagued Clippers.",
-      "why_it_matters": "Securing reliable young rotation pieces is vital as the front office evaluates long-term pieces during a rebuilding season.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWhFTmg5YUpKeDZ6SGwzZkNyNklXeWZyaFlpdVBQSVZydmNtUXJxdTh0TmxlVDg5LV9tVUdWUHZVSVZpRXM2Y3BiekIzMUlMWERPdzBFQ3NJZE12UVg5cTNtZ2N4dzNQQUk1VVlObjBSTklwaDhvcUpvS0NwaWt4aG82TTNIWVlOQnNSU1R3?oc=5",
-      "image_url": ""
-    },
-    {
-      "title": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
-      "source": "ESPN",
-      "published": "2026-12-23",
-      "category": "Breaking",
-      "is_breaking": false,
-      "breaking_reason": "",
-      "summary": "The organization recycled old fan-submitted jerseys from games earlier this season to handcraft over 5,000 holiday stockings for charity and local families.",
-      "why_it_matters": "A great community initiative that highlights the franchise's ongoing connection to its loyal fanbase.",
+      "summary": "The Clippers organization repurposed fan-turned-in jerseys from earlier this season into over 5,000 holiday stockings. It was a unique community outreach initiative during the holiday season.",
+      "why_it_matters": "Great off-court community win for a franchise trying to build strong local engagement at the new arena.",
       "url": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings",
       "image_url": "https://a.espncdn.com/photo/2026/1223/r1763464_2_608x342_16-9.jpg"
     }
   ],
   "trade_buzz": [
     {
-      "headline": "Aaron Gordon Integration and Long-term Fit",
+      "headline": "Aaron Gordon Integration and Future Outlook",
       "heat": "High",
-      "summary": "With Gordon recently acquired in the blockbuster trade from Denver, the front office is evaluating how his skillset anchors the frontcourt alongside the team's younger core.",
+      "summary": "Gordon is settling into his new role after being acquired in a blockbuster trade that caught him completely off guard. The front office expects him to anchor the forward rotation through the rest of this rebuilding campaign.",
       "players_mentioned": [
         "Aaron Gordon"
       ]
     },
     {
-      "headline": "Scanning the Market for Rebuilding Assets",
+      "headline": "DeMar DeRozan Hits Free Agency After Nuggets Release",
       "heat": "Medium",
-      "summary": "Sitting at 6-25, the Clippers remain prime candidates to take calls on veteran contracts as they look to accumulate future draft capital ahead of the deadline.",
-      "players_mentioned": []
-    },
-    {
-      "headline": "DeMar DeRozan Waived by Nuggets After Short Stint",
-      "heat": "Low",
-      "summary": "Following Denver's roster shuffle that sent Gordon to LA, veteran DeMar DeRozan was recently waived by the Nuggets, sparking casual chatter regarding veteran buyout market additions.",
+      "summary": "Following a contract release ending his brief stint in Denver, veteran scorer DeMar DeRozan is officially on the open market. While no formal links to LA have been made, rebuilding teams and contenders alike are monitoring his next move.",
       "players_mentioned": [
         "DeMar DeRozan",
-        "Aaron Gordon"
+        "Nikola Jokic"
       ]
     }
   ],
   "dev_spotlight": {
-    "player": "Keaton Wagler",
-    "summary": "The rookie guard is gaining invaluable reps as a starter amidst the team's injury crisis. His steady progression on both ends of the floor provides a bright spot in an otherwise challenging season."
+    "player": "Aaron Gordon",
+    "summary": "As the newest high-profile addition to the roster, Gordon is rapidly adjusting to heavy minutes and leadership expectations. His two-way intensity is providing a much-needed spark for the struggling Clippers rotation."
   },
   "players": [
     {
@@ -139,6 +126,7 @@
       "height": "6' 1\"",
       "weight": "192 lbs",
       "experience": "8 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png",
       "salary": "$42.2M",
       "status": "Day-To-Day",
@@ -150,7 +138,7 @@
         "spg": 0.8,
         "bpg": 0.2,
         "fg_pct": 46.8,
-        "fg3_pct": 0.0,
+        "fg3_pct": 36.6,
         "ft_pct": 84.5,
         "mpg": 31.4,
         "gp": 28
@@ -193,15 +181,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $42.2M. Monitoring league chatter.",
+        "role_and_form": "Darius Garland anchors the Clippers' backcourt as a primary offensive engine, though his recent 5-game stretch has fluctuated wildly from a 28-point outburst against San Antonio to a quiet 2-point night versus Golden State. Despite the scoring volatility, his high-level pick-and-roll passing remains a constant stabilizer for the unit.",
+        "development_watch": "Entering his prime at 26, Garland's elite shooting gravity (36.6% from deep) and passing vision are well-established, but he must iron out nightly consistency. Monitoring his durability under heavy ball-handling loads is key as he navigates a day-to-day status.",
+        "trade_and_contract": "At $42.2M annually, he is compensated as a franchise cornerstone and forms a vital financial and competitive pillar in LA. Trading him would require a massive haul, locking him in as core untouchable inventory.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 87,
+          "defense": 71,
+          "playmaking": 89,
+          "dev_upside": 83,
+          "trade_buzz": 35
         }
       }
     },
@@ -214,6 +202,7 @@
       "height": "6' 8\"",
       "weight": "190 lbs",
       "experience": "11 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3913176.png",
       "salary": "$40.0M",
       "status": "Active",
@@ -225,7 +214,7 @@
         "spg": 0.8,
         "bpg": 0.5,
         "fg_pct": 40.4,
-        "fg3_pct": 0.0,
+        "fg3_pct": 33.9,
         "ft_pct": 88.5,
         "mpg": 29.6,
         "gp": 14
@@ -268,15 +257,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $40.0M. Monitoring league chatter.",
+        "role_and_form": "Brandon Ingram acts as a scoring wing option when healthy, though his limited 14-game sample and recent performance swings (ranging from a 22-point night against Indiana to a 5-point dud against Miami) highlight ongoing adaptation. He provides iso scoring punch, but his defensive impact remains muted.",
+        "development_watch": "At 29 years old, Ingram's skill set is fully realized, centering around his elite mid-range pull-up and foul-drawing ability (88.5% FT). Staying healthy and refining his catch-and-shoot efficiency will dictate his closing-lineup utility.",
+        "trade_and_contract": "Carrying a hefty $40.0M salary, Ingram's contract borders on restrictive given his availability concerns, placing him squarely on the radar for potential roster-retooling discussions.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 83,
+          "defense": 68,
+          "playmaking": 78,
+          "dev_upside": 65,
+          "trade_buzz": 68
         }
       }
     },
@@ -289,6 +278,7 @@
       "height": "7' 1\"",
       "weight": "282 lbs",
       "experience": "19 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3448.png",
       "salary": "$8.8M",
       "status": "Active",
@@ -300,7 +290,7 @@
         "spg": 0.6,
         "bpg": 0.9,
         "fg_pct": 50.3,
-        "fg3_pct": 0.0,
+        "fg3_pct": 43.9,
         "ft_pct": 77.2,
         "mpg": 24.2,
         "gp": 31
@@ -343,15 +333,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $8.8M. Monitoring league chatter.",
+        "role_and_form": "Brook Lopez provides invaluable floor-spacing and rim protection, anchoring the center rotation with stellar 43.9% three-point shooting over 31 games. His recent 5-game stretch includes multiple 21-point outings, proving he can still punish sagging defenses.",
+        "development_watch": "Entering the twilight of his storied 19-year career at age 38, Lopez has seamlessly morphed into a lethal stretch-5 who alters shots without needing high verticality. Managing his minutes at 24.2 MPG is critical to keep his legs fresh for the stretch run.",
+        "trade_and_contract": "On a team-friendly $8.8M expiring deal, Lopez represents incredible value and a prime target for contenders looking to bolster frontcourt depth at the deadline.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 81,
+          "defense": 82,
+          "playmaking": 62,
+          "dev_upside": 40,
+          "trade_buzz": 75
         }
       }
     },
@@ -364,8 +354,9 @@
       "height": "6' 5\"",
       "weight": "188 lbs",
       "experience": "Rookie",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
-      "salary": "Standard NBA Contract",
+      "salary": "Standard NBA Deal",
       "status": "Active",
       "injury_note": "",
       "stats": {
@@ -375,7 +366,7 @@
         "spg": 0.6,
         "bpg": 0.1,
         "fg_pct": 32.7,
-        "fg3_pct": 0.0,
+        "fg3_pct": 30.5,
         "ft_pct": 86.7,
         "mpg": 21.5,
         "gp": 30
@@ -418,15 +409,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: Standard NBA Contract. Monitoring league chatter.",
+        "role_and_form": "Rookie Keaton Wagler has earned consistent minutes due to his fearlessness, highlighted by a dynamic 20-point performance against Miami and a solid 19-point, 5-assist game versus Philadelphia. His shot selection fluctuates, but his willingness to initiate offense stands out for a 19-year-old.",
+        "development_watch": "Shooting just 32.7% from the field and 30.5% from deep, Wagler is experiencing the typical efficiency growing pains of an NBA freshman. Refining his perimeter mechanics and decision-making against NBA coverages are the primary development checkpoints.",
+        "trade_and_contract": "Locked into a standard rookie deal, Wagler is a foundational development piece rather than a trade asset as the Clippers evaluate their future backcourt depth.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 69,
+          "defense": 62,
+          "playmaking": 70,
+          "dev_upside": 88,
+          "trade_buzz": 20
         }
       }
     },
@@ -439,6 +430,7 @@
       "height": "6' 8\"",
       "weight": "235 lbs",
       "experience": "13 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png",
       "salary": "$33.7M",
       "status": "Active",
@@ -450,7 +442,7 @@
         "spg": 0.7,
         "bpg": 0.5,
         "fg_pct": 41.3,
-        "fg3_pct": 0.0,
+        "fg3_pct": 25.0,
         "ft_pct": 79.5,
         "mpg": 28.0,
         "gp": 27
@@ -493,15 +485,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $33.7M. Monitoring league chatter.",
+        "role_and_form": "Fresh off a surprise trade to LA, Aaron Gordon has immediately stepped into a physical, connective forward role, tallying 19 points against Golden State and a 13-point, 7-assist game against Philadelphia. His high-IQ cutting and defensive versatility give the Clippers a much-needed athletic jolt.",
+        "development_watch": "Gordon's three-point shot remains a weak spot (25.0% this season), forcing opposing defenses to help off him, though his playmaking from the elbows helps mitigate that spacing issue. Integrating him fully into the offensive schemes following the recent trade headline is top priority.",
+        "trade_and_contract": "Making $33.7M at age 31, Gordon commands a steep price tag, but his skill set perfectly fits a contending timeline, making him a major acquisition rather than a short-term rental.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 77,
+          "defense": 84,
+          "playmaking": 79,
+          "dev_upside": 60,
+          "trade_buzz": 82
         }
       }
     },
@@ -514,6 +506,7 @@
       "height": "6' 5\"",
       "weight": "194 lbs",
       "experience": "4 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396818.png",
       "salary": "$2.5M",
       "status": "Out",
@@ -525,7 +518,7 @@
         "spg": 0.8,
         "bpg": 0.2,
         "fg_pct": 53.1,
-        "fg3_pct": 0.0,
+        "fg3_pct": 34.5,
         "ft_pct": 77.7,
         "mpg": 22.1,
         "gp": 60
@@ -568,15 +561,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $2.5M. Monitoring league chatter.",
+        "role_and_form": "Jordan Miller has been a reliable two-way wing contributor when healthy, boasting a strong 53.1% field goal percentage across 60 appearances. His recent stretch before landing on the injury report featured efficient scoring and steady secondary creation.",
+        "development_watch": "At 26 years old with four years of experience, Miller is maximizing his high-efficiency, low-mistake offensive profile while maintaining dependable perimeter defense. His path forward involves cementing a permanent spot in the nightly rotation once cleared to return.",
+        "trade_and_contract": "At a bargain $2.5M salary, Miller is one of the team's best value contracts, making him an extremely attractive asset for retention or trade aggregation.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 76,
+          "defense": 75,
+          "playmaking": 71,
+          "dev_upside": 74,
+          "trade_buzz": 48
         }
       }
     },
@@ -589,6 +582,7 @@
       "height": "6' 5\"",
       "weight": "215 lbs",
       "experience": "8 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065778.png",
       "salary": "$16.7M",
       "status": "Active",
@@ -600,7 +594,7 @@
         "spg": 0.8,
         "bpg": 0.0,
         "fg_pct": 36.8,
-        "fg3_pct": 0.0,
+        "fg3_pct": 35.0,
         "ft_pct": 82.6,
         "mpg": 25.2,
         "gp": 25
@@ -643,15 +637,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $16.7M. Monitoring league chatter.",
+        "role_and_form": "Max Strus provides floor-spacing gravity and high-motor wing play, recently erupting for 25 points against Indiana and 18 against Golden State. Though his season-long shooting has lagged at 36.8%, his gravity opens up driving lanes for teammates.",
+        "development_watch": "At 30 years old, Strus relies heavily on movement shooting and hustle stats (4.6 RPG), making consistency in his catch-and-shoot looks vital for his overall impact. His defensive limitations are occasionally exposed against elite isolation guards.",
+        "trade_and_contract": "Signed to a $16.7M mid-tier contract, Strus carries a fair value that appeals to teams seeking a tough, playoff-tested floor spacer.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 75,
+          "defense": 68,
+          "playmaking": 72,
+          "dev_upside": 55,
+          "trade_buzz": 60
         }
       }
     },
@@ -664,6 +658,7 @@
       "height": "6' 4\"",
       "weight": "207 lbs",
       "experience": "15 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6580.png",
       "salary": "$5.6M",
       "status": "Out",
@@ -675,7 +670,7 @@
         "spg": 0.5,
         "bpg": 0.0,
         "fg_pct": 37.5,
-        "fg3_pct": 0.0,
+        "fg3_pct": 36.8,
         "ft_pct": 75.0,
         "mpg": 20.2,
         "gp": 6
@@ -718,15 +713,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $5.6M. Monitoring league chatter.",
+        "role_and_form": "Bradley Beal's season has been derailed by injuries, limiting him to just 6 games where he has posted a modest 8.2 PPG in a reduced 20-minute bench role. His recent multi-game stretch showed flashes of shot creation, but availability remains his biggest hurdle.",
+        "development_watch": "Now 33 with 15 years of mileage, Beal's athleticism has declined, putting greater emphasis on his perimeter shooting and craftiness to generate offense. Health is the sole metric determining his utility for the remainder of the year.",
+        "trade_and_contract": "At a bargain $5.6M salary, his contract is low risk, though his lengthy injury history caps his reliability as a definitive trade chip.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
+          "offense": 74,
+          "defense": 61,
           "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "dev_upside": 40,
+          "trade_buzz": 45
         }
       }
     },
@@ -739,6 +734,7 @@
       "height": "6' 8\"",
       "weight": "205 lbs",
       "experience": "6 yrs",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432170.png",
       "salary": "$7.0M",
       "status": "Out",
@@ -750,7 +746,7 @@
         "spg": 1.1,
         "bpg": 0.8,
         "fg_pct": 60.6,
-        "fg3_pct": 0.0,
+        "fg3_pct": 30.0,
         "ft_pct": 61.1,
         "mpg": 16.1,
         "gp": 26
@@ -793,15 +789,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $7.0M. Monitoring league chatter.",
+        "role_and_form": "Isaiah Jackson brings high-flying vertical spacing and disruptive defense off the bench, anchoring his minutes with an elite 60.6% shooting clip. Currently sidelined with an injury, his prior outings featured active hands and strong shot-blocking instincts.",
+        "development_watch": "At 24, Jackson continues to refine his defensive discipline to avoid foul trouble while maximizing his explosive roll-gravity. Improving his free-throw shooting (61.1%) remains an ongoing development goal.",
+        "trade_and_contract": "Earning $7.0M, Jackson provides solid backup center value on a reasonable deal that makes him a reliable depth piece or trade sweetener.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 70,
+          "defense": 78,
+          "playmaking": 58,
+          "dev_upside": 75,
+          "trade_buzz": 40
         }
       }
     },
@@ -814,6 +810,7 @@
       "height": "6' 8\"",
       "weight": "207 lbs",
       "experience": "2 yrs",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png",
       "salary": "$2.2M",
       "status": "Active",
@@ -825,7 +822,7 @@
         "spg": 0.7,
         "bpg": 0.1,
         "fg_pct": 39.9,
-        "fg3_pct": 0.0,
+        "fg3_pct": 40.4,
         "ft_pct": 89.3,
         "mpg": 19.7,
         "gp": 30
@@ -868,15 +865,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $2.2M. Monitoring league chatter.",
+        "role_and_form": "Kobe Sanders has carved out an energetic guard role, highlighted by recent efficient scoring nights of 16 against Golden State and 15 against Philadelphia. His stellar 40.4% mark from deep makes him a dangerous spot-up threat.",
+        "development_watch": "In his second season at age 24, Sanders is showing encouraging developmental leaps in his shot selection and off-ball movement. Consistency on the defensive end will determine if he can crack a more permanent rotation spot.",
+        "trade_and_contract": "On a very manageable $2.2M deal, Sanders represents exceptional cost-controlled depth for the Clippers' long-term financial flexibility.",
         "ratings": {
           "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "defense": 66,
+          "playmaking": 65,
+          "dev_upside": 78,
+          "trade_buzz": 30
         }
       }
     },
@@ -889,6 +886,7 @@
       "height": "6' 7\"",
       "weight": "200 lbs",
       "experience": "4 yrs",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5106258.png",
       "salary": "$7.1M",
       "status": "Active",
@@ -900,7 +898,7 @@
         "spg": 0.6,
         "bpg": 0.1,
         "fg_pct": 46.4,
-        "fg3_pct": 0.0,
+        "fg3_pct": 46.2,
         "ft_pct": 74.2,
         "mpg": 15.4,
         "gp": 24
@@ -943,15 +941,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $7.1M. Monitoring league chatter.",
+        "role_and_form": "Gradey Dick operates as an elite perimeter specialist, shooting a scorching 46.2% from three-point range across 24 games. His recent 14-point performance against Philadelphia underscores his capability to capitalize on defensive breakdowns.",
+        "development_watch": "At 23, Dick's shooting mechanics are textbook, but expanding his off-the-dribble package and strengthening his frame to handle physical wing defenders are his next developmental hurdles.",
+        "trade_and_contract": "Making $7.1M on a rookie-scale extension track, Dick's elite shooting gravity makes him one of the most coveted young floor-spacers on the roster.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 76,
+          "defense": 64,
+          "playmaking": 60,
+          "dev_upside": 82,
+          "trade_buzz": 55
         }
       }
     },
@@ -964,6 +962,7 @@
       "height": "6' 11\"",
       "weight": "242 lbs",
       "experience": "2 yrs",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png",
       "salary": "$2.9M",
       "status": "Active",
@@ -975,7 +974,7 @@
         "spg": 0.2,
         "bpg": 0.8,
         "fg_pct": 54.8,
-        "fg3_pct": 0.0,
+        "fg3_pct": 20.0,
         "ft_pct": 60.0,
         "mpg": 14.5,
         "gp": 10
@@ -1018,14 +1017,14 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $2.9M. Monitoring league chatter.",
+        "role_and_form": "Tracking current rotation role and recent form.",
+        "development_watch": "At 23 years old in his second season, he is learning how to leverage his size for rim protection (0.8 BPG) without fouling out. Expanding his offensive range outside the paint will be key to his long-term ceiling.",
+        "trade_and_contract": "On a low-cost $2.9M contract, he offers great frontcourt depth and financial flexibility for the franchise.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
+          "offense": 67,
+          "defense": 73,
+          "playmaking": 52,
+          "dev_upside": 77,
           "trade_buzz": 25
         }
       }
@@ -1039,8 +1038,9 @@
       "height": "6' 11\"",
       "weight": "208 lbs",
       "experience": "Rookie",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5075626.png",
-      "salary": "Standard NBA Contract",
+      "salary": "Standard NBA Deal",
       "status": "Day-To-Day",
       "injury_note": "",
       "stats": {
@@ -1050,7 +1050,7 @@
         "spg": 0.4,
         "bpg": 0.7,
         "fg_pct": 52.4,
-        "fg3_pct": 0.0,
+        "fg3_pct": 28.0,
         "ft_pct": 74.5,
         "mpg": 12.4,
         "gp": 25
@@ -1093,15 +1093,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: Standard NBA Contract. Monitoring league chatter.",
+        "role_and_form": "Baba Miller provides intriguing length and versatility in the frontcourt, highlighted by a strong 15-point showing against Indiana and steady rebounding presence. He is currently day-to-day, but has shown flashes of high-IQ passing when on the floor.",
+        "development_watch": "As a 22-year-old rookie, Miller exhibits great defensive instincts and rim protection (0.7 BPG), though his perimeter jumper (28.0% 3PT) needs polish. His growth curve depends heavily on adding strength to handle NBA centers.",
+        "trade_and_contract": "Signed to a standard rookie deal, Miller is a developmental project with high defensive upside who is firmly anchored in the team's long-term plans.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
-          "trade_buzz": 25
+          "offense": 66,
+          "defense": 74,
+          "playmaking": 67,
+          "dev_upside": 85,
+          "trade_buzz": 30
         }
       }
     },
@@ -1114,6 +1114,7 @@
       "height": "6' 2\"",
       "weight": "202 lbs",
       "experience": "4 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4398390.png",
       "salary": "$2.4M",
       "status": "Active",
@@ -1125,7 +1126,7 @@
         "spg": 0.5,
         "bpg": 0.1,
         "fg_pct": 37.2,
-        "fg3_pct": 0.0,
+        "fg3_pct": 35.0,
         "ft_pct": 60.0,
         "mpg": 11.4,
         "gp": 11
@@ -1168,14 +1169,14 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $2.4M. Monitoring league chatter.",
+        "role_and_form": "Jalen Pickett acts as a steady hand off the bench, using his high basketball IQ to orchestrate the second unit with games like a 7-assist night against Memphis. Though his scoring is limited (3.8 PPG), his floor generalship stabilizes choppy lineups.",
+        "development_watch": "At 27, Pickett's game is mature, relying on pace, clever screening, and passing vision rather than athleticism. Improving his individual scoring threat will keep defenses honest when he runs the pick-and-roll.",
+        "trade_and_contract": "Carrying a minimal $2.4M salary, Pickett is a low-risk, high-intelligence backup point guard who provides dependable depth.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
-          "dev_upside": 70,
+          "offense": 65,
+          "defense": 64,
+          "playmaking": 77,
+          "dev_upside": 60,
           "trade_buzz": 25
         }
       }
@@ -1189,8 +1190,9 @@
       "height": "6' 7\"",
       "weight": "224 lbs",
       "experience": "Rookie",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105832.png",
-      "salary": "Standard NBA Contract",
+      "salary": "Standard NBA Deal",
       "status": "Active",
       "injury_note": "",
       "stats": {
@@ -1200,7 +1202,7 @@
         "spg": 0.0,
         "bpg": 0.1,
         "fg_pct": 57.1,
-        "fg3_pct": 0.0,
+        "fg3_pct": 33.3,
         "ft_pct": 50.0,
         "mpg": 5.5,
         "gp": 11
@@ -1243,15 +1245,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: Standard NBA Contract. Monitoring league chatter.",
+        "role_and_form": "Nick Martinelli provides brief, highly efficient bursts of interior scoring when called upon, shooting 57.1% from the field across 11 limited appearances. His recent games feature clean finishes around the rim and active cutting.",
+        "development_watch": "As a 22-year-old rookie, Martinelli is fighting for consistent minutes in a crowded frontcourt, focusing on defensive positioning and rebounding efficiency. His 33.3% mark from deep suggests potential as a stretch forward.",
+        "trade_and_contract": "On a standard rookie deal, he occupies a deep-bench developmental slot with virtually zero financial risk.",
         "ratings": {
-          "offense": 72,
-          "defense": 72,
-          "playmaking": 68,
+          "offense": 63,
+          "defense": 60,
+          "playmaking": 55,
           "dev_upside": 70,
-          "trade_buzz": 25
+          "trade_buzz": 15
         }
       }
     },
@@ -1264,6 +1266,7 @@
       "height": "6' 5\"",
       "weight": "190 lbs",
       "experience": "3 yrs",
+      "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4845363.png",
       "salary": "$2.3M",
       "status": "Active",
@@ -1275,7 +1278,7 @@
         "spg": 0.2,
         "bpg": 0.1,
         "fg_pct": 36.6,
-        "fg3_pct": 0.0,
+        "fg3_pct": 36.4,
         "ft_pct": 66.7,
         "mpg": 8.1,
         "gp": 14
@@ -1318,14 +1321,14 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $2.3M. Monitoring league chatter.",
+        "role_and_form": "Tracking current rotation role and recent form.",
+        "development_watch": "Monitoring minutes, efficiency, and growth trajectory.",
+        "trade_and_contract": "Current deal: $2.3M. Monitoring trade deadline chatter.",
         "ratings": {
           "offense": 72,
           "defense": 72,
           "playmaking": 68,
-          "dev_upside": 70,
+          "dev_upside": 75,
           "trade_buzz": 25
         }
       }
@@ -1339,6 +1342,7 @@
       "height": "6' 10\"",
       "weight": "240 lbs",
       "experience": "7 yrs",
+      "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png",
       "salary": "$7.5M",
       "status": "Active",
@@ -1350,7 +1354,7 @@
         "spg": 0.3,
         "bpg": 0.3,
         "fg_pct": 44.4,
-        "fg3_pct": 0.0,
+        "fg3_pct": 50.0,
         "ft_pct": 66.7,
         "mpg": 3.9,
         "gp": 8
@@ -1393,14 +1397,14 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Awaiting Gemini AI analysis.",
-        "development_watch": "Tracking recent minutes and role evolution.",
-        "trade_and_contract": "Current deal: $7.5M. Monitoring league chatter.",
+        "role_and_form": "Tracking current rotation role and recent form.",
+        "development_watch": "Monitoring minutes, efficiency, and growth trajectory.",
+        "trade_and_contract": "Current deal: $7.5M. Monitoring trade deadline chatter.",
         "ratings": {
           "offense": 72,
           "defense": 72,
           "playmaking": 68,
-          "dev_upside": 70,
+          "dev_upside": 65,
           "trade_buzz": 25
         }
       }
@@ -1408,6 +1412,7 @@
   ],
   "upcoming_games": [
     {
+      "event_id": "401910213",
       "opponent": "Indiana Pacers",
       "opponent_abbr": "IND",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
@@ -1415,11 +1420,16 @@
       "date_pt": "Tue Dec 29 • 4:00 PM PST",
       "is_home": false,
       "venue": "Gainbridge Fieldhouse",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910228",
       "opponent": "Cleveland Cavaliers",
       "opponent_abbr": "CLE",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
@@ -1427,11 +1437,16 @@
       "date_pt": "Thu Dec 31 • 12:00 PM PST",
       "is_home": false,
       "venue": "Rocket Arena",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910237",
       "opponent": "Toronto Raptors",
       "opponent_abbr": "TOR",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
@@ -1439,11 +1454,16 @@
       "date_pt": "Fri Jan 1 • 4:30 PM PST",
       "is_home": false,
       "venue": "Scotiabank Arena",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910255",
       "opponent": "Washington Wizards",
       "opponent_abbr": "WSH",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
@@ -1451,11 +1471,16 @@
       "date_pt": "Sun Jan 3 • 4:00 PM PST",
       "is_home": false,
       "venue": "Capital One Arena",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910267",
       "opponent": "Orlando Magic",
       "opponent_abbr": "ORL",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
@@ -1463,11 +1488,16 @@
       "date_pt": "Tue Jan 5 • 4:00 PM PST",
       "is_home": false,
       "venue": "Kia Center",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910286",
       "opponent": "Milwaukee Bucks",
       "opponent_abbr": "MIL",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
@@ -1475,11 +1505,16 @@
       "date_pt": "Thu Jan 7 • 5:00 PM PST",
       "is_home": false,
       "venue": "Fiserv Forum",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910304",
       "opponent": "Boston Celtics",
       "opponent_abbr": "BOS",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
@@ -1487,11 +1522,16 @@
       "date_pt": "Sat Jan 9 • 7:30 PM PST",
       "is_home": true,
       "venue": "Intuit Dome",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910318",
       "opponent": "Los Angeles Lakers",
       "opponent_abbr": "LAL",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
@@ -1499,11 +1539,16 @@
       "date_pt": "Mon Jan 11 • 7:30 PM PST",
       "is_home": true,
       "venue": "Intuit Dome",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": true,
-      "rivalry_label": "Lakers (LA Rivalry)"
+      "rivalry_label": "Lakers (LA Rivalry)",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910342",
       "opponent": "Sacramento Kings",
       "opponent_abbr": "SAC",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
@@ -1511,11 +1556,16 @@
       "date_pt": "Thu Jan 14 • 7:00 PM PST",
       "is_home": false,
       "venue": "Golden 1 Center",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": true,
-      "rivalry_label": "Kings (Pacific Rival)"
+      "rivalry_label": "Kings (Pacific Rival)",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910350",
       "opponent": "Orlando Magic",
       "opponent_abbr": "ORL",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
@@ -1523,11 +1573,16 @@
       "date_pt": "Fri Jan 15 • 7:30 PM PST",
       "is_home": true,
       "venue": "Intuit Dome",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910367",
       "opponent": "Phoenix Suns",
       "opponent_abbr": "PHX",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
@@ -1535,11 +1590,16 @@
       "date_pt": "Mon Jan 18 • 7:30 PM PST",
       "is_home": true,
       "venue": "Intuit Dome",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": true,
-      "rivalry_label": "Suns (Pacific Rival)"
+      "rivalry_label": "Suns (Pacific Rival)",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910382",
       "opponent": "Utah Jazz",
       "opponent_abbr": "UTAH",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
@@ -1547,11 +1607,16 @@
       "date_pt": "Wed Jan 20 • 6:00 PM PST",
       "is_home": false,
       "venue": "Delta Center",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910399",
       "opponent": "Washington Wizards",
       "opponent_abbr": "WSH",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
@@ -1559,11 +1624,16 @@
       "date_pt": "Fri Jan 22 • 7:30 PM PST",
       "is_home": true,
       "venue": "Intuit Dome",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
     },
     {
+      "event_id": "401910411",
       "opponent": "New York Knicks",
       "opponent_abbr": "NY",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
@@ -1571,9 +1641,100 @@
       "date_pt": "Sun Jan 24 • 4:00 PM PST",
       "is_home": false,
       "venue": "Madison Square Garden",
-      "broadcast": "Local / League Pass",
+      "broadcast": "FanDuel SN / League Pass",
       "is_rivalry": false,
-      "rivalry_label": ""
+      "rivalry_label": "",
+      "completed": false,
+      "lac_score": "",
+      "opp_score": "",
+      "lac_won": false
+    }
+  ],
+  "recent_games": [
+    {
+      "event_id": "401910205",
+      "opponent": "Philadelphia 76ers",
+      "opponent_abbr": "PHI",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "date_iso": "2026-12-28T02:00Z",
+      "date_pt": "Sun Dec 27 • 6:00 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "FanDuel SN / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": "",
+      "completed": true,
+      "lac_score": "117",
+      "opp_score": "119",
+      "lac_won": false
+    },
+    {
+      "event_id": "401910194",
+      "opponent": "Memphis Grizzlies",
+      "opponent_abbr": "MEM",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+      "date_iso": "2026-12-27T03:30Z",
+      "date_pt": "Sat Dec 26 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "FanDuel SN / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": "",
+      "completed": true,
+      "lac_score": "100",
+      "opp_score": "122",
+      "lac_won": false
+    },
+    {
+      "event_id": "401910186",
+      "opponent": "Golden State Warriors",
+      "opponent_abbr": "GS",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "date_iso": "2026-12-24T03:30Z",
+      "date_pt": "Wed Dec 23 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "FanDuel SN / League Pass",
+      "is_rivalry": true,
+      "rivalry_label": "Warriors (Pacific Rival)",
+      "completed": true,
+      "lac_score": "114",
+      "opp_score": "109",
+      "lac_won": true
+    },
+    {
+      "event_id": "401910168",
+      "opponent": "Denver Nuggets",
+      "opponent_abbr": "DEN",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "date_iso": "2026-12-22T03:30Z",
+      "date_pt": "Mon Dec 21 • 7:30 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "FanDuel SN / League Pass",
+      "is_rivalry": true,
+      "rivalry_label": "Nuggets (West Contender)",
+      "completed": true,
+      "lac_score": "88",
+      "opp_score": "126",
+      "lac_won": false
+    },
+    {
+      "event_id": "401910158",
+      "opponent": "Indiana Pacers",
+      "opponent_abbr": "IND",
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "date_iso": "2026-12-21T03:00Z",
+      "date_pt": "Sun Dec 20 • 7:00 PM PST",
+      "is_home": true,
+      "venue": "Intuit Dome",
+      "broadcast": "FanDuel SN / League Pass",
+      "is_rivalry": false,
+      "rivalry_label": "",
+      "completed": true,
+      "lac_score": "124",
+      "opp_score": "132",
+      "lac_won": false
     }
   ],
   "key_dates": [
