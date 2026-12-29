@@ -409,7 +409,7 @@ def fetch_roster():
     return players
 
 
-def call_gemini_json(prompt, models=("gemini-2.5-flash", "gemini-2.0-flash")):
+def call_gemini_json(prompt, models=("gemini-3.8-flash", "gemini-2.0-flash")):
     if not GEMINI_API_KEY:
         print("[warn] GEMINI_API_KEY not set. Skipping AI enrichment.")
         return None
