@@ -1,13 +1,13 @@
 {
-  "name": "Clippers HQ \u2014 Daily Intel & Roster",
+  "name": "Clippers HQ \u2014 Live Intuit Dome Intel",
   "short_name": "Clippers HQ",
-  "description": "Personal LA Clippers news briefing, AI summaries, player deep dives, trade buzz, and key dates.",
+  "description": "Live LA Clippers Game Day tracker, AI news briefing, player deep dives, youth watch, trade buzz, and standings.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#070D1F",
-  "theme_color": "#0B132B",
+  "background_color": "#061529",
+  "theme_color": "#0A2240",
   "icons": [
     {
       "src": "icon-192.png",

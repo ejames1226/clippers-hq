@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-Clippers HQ — Automated 7x-Daily News, Stats & AI Deep-Dive Scanner
-Zero external pip dependencies (uses Python 3 standard library only).
+Clippers HQ v2 — Automated News, Stats, AI Deep-Dive & Native Web Push Scanner
 """
 
 import json
@@ -15,14 +14,23 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from html import unescape
 
+try:
+    from pywebpush import webpush, WebPushException
+    HAS_WEBPUSH = True
+except ImportError:
+    HAS_WEBPUSH = False
+
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
-APP_URL = "https://ejames1226.github.io/clippers-hq/"
+VAPID_PRIVATE_KEY = os.environ.get("VAPID_PRIVATE_KEY", "").strip()
+PUSH_SUBSCRIPTION = os.environ.get("PUSH_SUBSCRIPTION", "").strip()
+TEST_PUSH = os.environ.get("TEST_PUSH", "").strip().lower() == "true"
 
+APP_URL = "https://ejames1226.github.io/clippers-hq/"
 DATA_PATH = os.path.join("data", "clippers_data.json")
 ALERT_PATH = os.path.join("data", "last_alert.json")
 
-USER_AGENT = "Mozilla/5.0 (compatible; ClippersHQBot/1.0; +https://github.com/ejames1226/clippers-hq)"
+USER_AGENT = "Mozilla/5.0 (compatible; ClippersHQBot/2.0; +https://github.com/ejames1226/clippers-hq)"
 
 RIVAL_TEAMS = {
     "LAL": "Lakers (LA Rivalry)",
@@ -63,10 +71,8 @@ def strip_html(text):
 
 
 def now_pacific():
-    # Simple PST/PDT handling for California
     utc_now = datetime.now(timezone.utc)
     year = utc_now.year
-    # Second Sunday in March to First Sunday in November = PDT (UTC-7), else PST (UTC-8)
     mar1 = datetime(year, 3, 1, tzinfo=timezone.utc)
     dst_start = mar1 + timedelta(days=(6 - mar1.weekday()) % 7 + 7, hours=10)
     nov1 = datetime(year, 11, 1, tzinfo=timezone.utc)
@@ -93,12 +99,19 @@ def format_iso_to_pt(iso_str):
 def fetch_espn_news():
     items = []
     try:
-        data = http_get_json("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?team=12&limit=15")
+        data = http_get_json("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news?team=12&limit=18")
         for a in data.get("articles", []):
             img = ""
             images = a.get("images") or []
             if images:
-                img = images[0].get("url", "")
+                # Prefer action photos over matchup graphic logos when multiple exist
+                for im in images:
+                    u = im.get("url", "")
+                    if u and "combiner" not in u.lower() and "default-team" not in u.lower():
+                        img = u
+                        break
+                if not img:
+                    img = images[0].get("url", "")
             link = a.get("links", {}).get("web", {}).get("href", "")
             items.append({
                 "title": a.get("headline", "").strip(),
@@ -118,7 +131,6 @@ def fetch_rss(url, source_name, filter_clippers=False, limit=12):
     try:
         xml_text = http_get(url, timeout=18)
         root = ET.fromstring(xml_text)
-        # Support both RSS <item> and Atom <entry>
         entries = root.findall(".//item")
         is_atom = False
         if not entries:
@@ -145,7 +157,7 @@ def fetch_rss(url, source_name, filter_clippers=False, limit=12):
                     tag = child.tag.lower()
                     if "content" in tag or "thumbnail" in tag or "enclosure" in tag:
                         cand = child.attrib.get("url", "")
-                        if cand and any(ext in cand.lower() for ext in [".jpg", ".jpeg", ".png", ".webp", "espncdn", "vox-cdn", "sbnation"]):
+                        if cand and any(ext in cand.lower() for ext in [".jpg", ".jpeg", ".png", ".webp", "espncdn", "cbsi", "yimg"]):
                             img = cand
                             break
                 if not img:
@@ -158,7 +170,7 @@ def fetch_rss(url, source_name, filter_clippers=False, limit=12):
 
             if filter_clippers:
                 haystack = f"{title} {desc}".lower()
-                if not any(k in haystack for k in ["clipper", "kawhi", "harden", "zubac", "intuit dome", "ty lue", "tyronn lue"]):
+                if not any(k in haystack for k in ["clipper", "intuit dome", "ty lue", "tyronn lue", "los angeles clippers", "la clippers"]):
                     continue
 
             items.append({
@@ -177,16 +189,18 @@ def fetch_rss(url, source_name, filter_clippers=False, limit=12):
 def collect_all_news():
     all_news = []
     all_news.extend(fetch_espn_news())
-    all_news.extend(fetch_rss("https://www.clipsnation.com/rss/index.xml", "Clips Nation", False, 10))
-    all_news.extend(fetch_rss("https://hoopshype.com/team/los-angeles-clippers/feed/", "HoopsHype", False, 10))
     all_news.extend(fetch_rss("https://www.cbssports.com/rss/headlines/nba/", "CBS Sports", True, 8))
     all_news.extend(fetch_rss("https://sports.yahoo.com/nba/rss.xml", "Yahoo Sports", True, 8))
+    all_news.extend(fetch_rss("https://basketball.realgm.com/rss/wiretap/0/0.xml", "RealGM Wiretap", True, 8))
     all_news.extend(fetch_rss(
         "https://news.google.com/rss/search?q=%22LA+Clippers%22+OR+%22Los+Angeles+Clippers%22+when:2d&hl=en-US&gl=US&ceid=US:en",
-        "Clippers Wire / Beat", False, 12
+        "Clippers Beat", False, 12
+    ))
+    all_news.extend(fetch_rss(
+        "https://news.google.com/rss/search?q=%22LA+Clippers%22+(trade+OR+rumor+OR+draft+OR+injury)+when:4d&hl=en-US&gl=US&ceid=US:en",
+        "Clippers Rumors", False, 8
     ))
 
-    # Deduplicate by normalized title
     seen = set()
     unique = []
     for item in all_news:
@@ -207,6 +221,7 @@ def fetch_team_and_schedule():
         "next_game": None
     }
     upcoming = []
+    recent_completed = []
 
     try:
         t = http_get_json("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/lac").get("team", {})
@@ -225,6 +240,7 @@ def fetch_team_and_schedule():
         sched = http_get_json("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/lac/schedule")
         utc_now = datetime.now(timezone.utc)
         for ev in sched.get("events", []):
+            ev_id = str(ev.get("id", ""))
             ev_date = ev.get("date", "")
             try:
                 dt = datetime.fromisoformat(ev_date.replace("Z", "+00:00"))
@@ -232,20 +248,25 @@ def fetch_team_and_schedule():
                 continue
             comp = (ev.get("competitions") or [{}])[0]
             status_type = comp.get("status", {}).get("type", {})
-            if status_type.get("completed"):
-                continue
-            if dt < utc_now - timedelta(hours=5):
-                continue
+            completed = bool(status_type.get("completed"))
 
             competitors = comp.get("competitors", [])
             opp = None
             is_home = False
+            lac_score = ""
+            opp_score = ""
+            lac_won = False
             for c in competitors:
                 abbr = c.get("team", {}).get("abbreviation", "")
+                sc = c.get("score", {})
+                sc_val = sc.get("displayValue", "") if isinstance(sc, dict) else str(sc)
                 if abbr == "LAC":
                     is_home = (c.get("homeAway") == "home")
+                    lac_score = sc_val
+                    lac_won = bool(c.get("winner"))
                 else:
                     opp = c.get("team", {})
+                    opp_score = sc_val
             if not opp:
                 continue
 
@@ -258,6 +279,7 @@ def fetch_team_and_schedule():
             venue = comp.get("venue", {}).get("fullName", "Intuit Dome" if is_home else "Away")
 
             game_obj = {
+                "event_id": ev_id,
                 "opponent": opp_name,
                 "opponent_abbr": opp_abbr,
                 "opponent_logo": opp_logo,
@@ -265,19 +287,26 @@ def fetch_team_and_schedule():
                 "date_pt": format_iso_to_pt(ev_date),
                 "is_home": is_home,
                 "venue": venue,
-                "broadcast": ", ".join(broadcasts[:2]) if broadcasts else "Local / League Pass",
+                "broadcast": ", ".join(broadcasts[:2]) if broadcasts else "FanDuel SN / League Pass",
                 "is_rivalry": opp_abbr in RIVAL_TEAMS,
-                "rivalry_label": RIVAL_TEAMS.get(opp_abbr, "")
+                "rivalry_label": RIVAL_TEAMS.get(opp_abbr, ""),
+                "completed": completed,
+                "lac_score": lac_score,
+                "opp_score": opp_score,
+                "lac_won": lac_won
             }
-            upcoming.append(game_obj)
-            if len(upcoming) >= 14:
-                break
+
+            if completed:
+                recent_completed.append(game_obj)
+            elif dt >= utc_now - timedelta(hours=5):
+                if len(upcoming) < 14:
+                    upcoming.append(game_obj)
     except Exception as e:
         print(f"[warn] Schedule fetch failed: {e}")
 
     if upcoming:
         team_info["next_game"] = upcoming[0]
-    return team_info, upcoming
+    return team_info, upcoming, recent_completed[-5:][::-1]
 
 
 def fetch_player_overview(athlete_id):
@@ -287,12 +316,10 @@ def fetch_player_overview(athlete_id):
         url = f"https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{athlete_id}/overview"
         ov = http_get_json(url, timeout=12)
 
-        # Parse season averages
         stat_block = ov.get("statistics", {})
         names = [n.lower() for n in stat_block.get("names", [])]
         splits = stat_block.get("splits", [])
         if splits and names:
-            # Prefer regular season split (usually index 0)
             vals = splits[0].get("stats", [])
             stat_map = dict(zip(names, vals))
             def fval(keys):
@@ -314,7 +341,6 @@ def fetch_player_overview(athlete_id):
             stats["mpg"] = fval(["avgminutes", "minutes"])
             stats["gp"] = int(fval(["gamesplayed", "gp"]))
 
-        # Parse last 5 games from gameLog
         glog = ov.get("gameLog", {})
         g_names = [n.lower() for n in glog.get("statistics", [{}])[0].get("names", [])] if glog.get("statistics") else []
         g_events_map = glog.get("events", {})
@@ -340,7 +366,7 @@ def fetch_player_overview(athlete_id):
                 "ast": gnum(["assists", "ast"]),
                 "min": gnum(["minutes", "min"])
             })
-        last5.reverse()  # chronological order left-to-right for charts
+        last5.reverse()
     except Exception as e:
         print(f"[warn] Overview failed for athlete {athlete_id}: {e}")
     return stats, last5
@@ -356,18 +382,16 @@ def fetch_roster():
             name = a.get("displayName", "Unknown")
             pos = a.get("position", {}).get("abbreviation", "F")
             jersey = a.get("jersey", "--")
-            age = a.get("age", "--")
+            age = a.get("age", 25)
             height = a.get("displayHeight", "--")
             weight = a.get("displayWeight", "--")
             exp_years = a.get("experience", {}).get("years", 0)
             headshot = a.get("headshot", {}).get("href", "https://a.espncdn.com/i/headshots/nba/players/full/0.png")
 
-            # Salary / Contract if provided
             contract_info = a.get("contract", {})
             salary_num = contract_info.get("salary", 0)
-            salary_str = f"${salary_num/1_000_000:.1f}M" if salary_num and salary_num > 100000 else "Standard NBA Contract"
+            salary_str = f"${salary_num/1_000_000:.1f}M" if salary_num and salary_num > 100000 else "Standard NBA Deal"
 
-            # Injury status
             injuries = a.get("injuries", [])
             status = "Active"
             injury_note = ""
@@ -376,7 +400,9 @@ def fetch_roster():
                 injury_note = injuries[0].get("shortComment") or injuries[0].get("longComment") or ""
 
             stats, last5 = fetch_player_overview(aid)
-            time.sleep(0.15)  # polite pacing
+            time.sleep(0.15)
+
+            is_young_core = (isinstance(age, int) and age <= 24) or (isinstance(exp_years, int) and exp_years <= 2)
 
             players.append({
                 "id": aid,
@@ -387,6 +413,7 @@ def fetch_roster():
                 "height": height,
                 "weight": weight,
                 "experience": f"{exp_years} yr" if exp_years == 1 else f"{exp_years} yrs" if exp_years else "Rookie",
+                "is_young_core": is_young_core,
                 "headshot": headshot,
                 "salary": salary_str,
                 "status": status,
@@ -394,14 +421,13 @@ def fetch_roster():
                 "stats": stats,
                 "last5": last5,
                 "ai_deep_dive": {
-                    "role_and_form": "Awaiting Gemini AI analysis.",
-                    "development_watch": "Tracking recent minutes and role evolution.",
-                    "trade_and_contract": f"Current deal: {salary_str}. Monitoring league chatter.",
-                    "ratings": {"offense": 72, "defense": 72, "playmaking": 68, "dev_upside": 70, "trade_buzz": 25}
+                    "role_and_form": "Tracking current rotation role and recent form.",
+                    "development_watch": "Monitoring minutes, efficiency, and growth trajectory.",
+                    "trade_and_contract": f"Current deal: {salary_str}. Monitoring trade deadline chatter.",
+                    "ratings": {"offense": 72, "defense": 72, "playmaking": 68, "dev_upside": 75 if is_young_core else 65, "trade_buzz": 25}
                 }
             })
 
-        # Sort by PPG descending so stars & starters appear first
         players.sort(key=lambda p: (p["stats"]["ppg"], p["stats"]["mpg"]), reverse=True)
         print(f"[info] Loaded {len(players)} Clippers players with stats.")
     except Exception as e:
@@ -457,7 +483,7 @@ def enrich_news_with_gemini(raw_articles, team_info):
         for i, a in enumerate(raw_articles[:25])
     ]
 
-    prompt = f"""You are the head NBA beat analyst for a die-hard LA Clippers fan who has very little time and ONLY wants the most important Clippers intel (no fluff, no clickbait).
+    prompt = f"""You are the head NBA beat analyst for a die-hard LA Clippers fan who wants fast, punchy, zero-fluff Clippers intel.
 Team status: {team_info.get('record')} ({team_info.get('standing')}, streak: {team_info.get('streak')}).
 
 Below are recently published Clippers news items:
@@ -467,43 +493,43 @@ Return a strict JSON object with this exact schema:
 {{
   "daily_tldr": "2 crisp sentences summarizing the biggest Clippers storyline right now.",
   "picture_of_the_day": {{
-    "image_url": "Pick the best valid image_url from the articles above (or empty string if none)",
+    "image_url": "Pick the best REAL GAME ACTION PHOTO image_url from the articles above (avoid team-logo split graphics if a real player/game photo is available)",
     "caption": "1 punchy sentence caption describing the photo/story",
     "source": "Source name",
     "article_url": "Matching article url"
   }},
   "articles": [
     {{
-      "title": "Clean, punchy headline",
+      "title": "Short, sporty, punchy headline (max 85 chars)",
       "source": "Source name",
-      "published": "Short human-readable time or date",
+      "published": "Short human-readable date/time like 'Dec 28' or 'Today'",
       "category": "One of: Breaking, Trades, Injuries, Game Recap, Player Dev, Rivalry",
       "is_breaking": false,
-      "breaking_reason": "Only non-empty if is_breaking is true (e.g., Major trade completed, Star player injury update, Big signing/coaching change)",
-      "summary": "2-3 concise sentences giving only the important facts.",
-      "why_it_matters": "1 sharp sentence on what this means for the Clippers' season, rotation, or trade deadline.",
+      "breaking_reason": "Only non-empty if is_breaking is true",
+      "summary": "2 concise sentences giving only the important facts.",
+      "why_it_matters": "1 sharp sentence on what this means for the Clippers' season, young core, or trade deadline.",
       "url": "Exact article url from input",
       "image_url": "Exact image_url from input or empty string"
     }}
   ],
   "trade_buzz": [
     {{
-      "headline": "Short trade rumor or asset storyline",
+      "headline": "Short trade rumor, rebuild angle, or asset storyline",
       "heat": "Low, Medium, or High",
-      "summary": "2 concise sentences on the rumor, target, or contract angle.",
+      "summary": "2 concise sentences on the rumor, target, draft asset, or contract angle.",
       "players_mentioned": ["Player 1", "Player 2"]
     }}
   ],
   "dev_spotlight": {{
-    "player": "Name of 1 Clippers player currently trending in development or stepping into a bigger role",
+    "player": "Name of 1 Clippers player (especially young core) trending in development or stepping into a bigger role",
     "summary": "2 sentences on their growth, minutes, or impact."
   }}
 }}
 
 Rules:
 - Select the TOP 6 to 10 most important, non-duplicate Clippers stories.
-- Set "is_breaking": true ONLY for truly major news (completed trade, major trade talks heating up, star injury/return update, major signing, or huge rivalry win/upset). Routine previews or minor rumors must be false.
-- Always provide 2-4 trade_buzz items even if rumors are quiet (mention key trade chips, cap/contract angles, or deadline needs).
+- Set "is_breaking": true ONLY for truly major news (completed trade, major trade talks heating up, star injury/return update, major signing/firing, or huge rivalry upset).
+- Always provide 2-4 trade_buzz items.
 """
     return call_gemini_json(prompt)
 
@@ -539,9 +565,9 @@ Players:
 Return a strict JSON object mapping each player "id" (string) to their deep-dive analysis:
 {{
   "<player_id>": {{
-    "role_and_form": "2 crisp sentences on their current role, recent 5-game form, and impact on winning.",
+    "role_and_form": "2 crisp sentences on their current role, recent 5-game form, and impact.",
     "development_watch": "1-2 sentences on their skill growth, efficiency trends, or what to watch next.",
-    "trade_and_contract": "1-2 sentences on their contract value and whether they are untouchable, a core piece, or a trade deadline chip.",
+    "trade_and_contract": "1-2 sentences on their contract value and whether they are a core piece or trade deadline chip.",
     "ratings": {{
       "offense": 0-99,
       "defense": 0-99,
@@ -551,7 +577,6 @@ Return a strict JSON object mapping each player "id" (string) to their deep-dive
     }}
   }}
 }}
-Be realistic and grounded strictly in the provided stats and NBA context.
 """
     ai_map = call_gemini_json(prompt)
     if isinstance(ai_map, dict):
@@ -566,9 +591,41 @@ Be realistic and grounded strictly in the provided stats and NBA context.
                 }
 
 
+def send_native_web_push(title, body, url=APP_URL, tag="clippers-breaking"):
+    if not (HAS_WEBPUSH and VAPID_PRIVATE_KEY and PUSH_SUBSCRIPTION):
+        return False
+    try:
+        sub_info = json.loads(PUSH_SUBSCRIPTION)
+        payload = json.dumps({
+            "title": title,
+            "body": body,
+            "url": url,
+            "tag": tag
+        })
+        webpush(
+            subscription_info=sub_info,
+            data=payload,
+            vapid_private_key=VAPID_PRIVATE_KEY,
+            vapid_claims={"sub": "mailto:clippers-hq@ejames1226.github.io"}
+        )
+        print("[info] Sent built-in Native Web Push notification to Clippers HQ!")
+        return True
+    except Exception as e:
+        print(f"[warn] Native Web Push failed: {e}")
+        return False
+
+
 def maybe_send_breaking_alert(articles):
-    if not NTFY_TOPIC:
-        print("[info] NTFY_TOPIC not set; skipping push alerts.")
+    if TEST_PUSH:
+        print("[info] TEST_PUSH enabled — sending test notification...")
+        ok = send_native_web_push(
+            "CLIPPERS HQ: Built-in Alerts Active!",
+            "Native notifications are wired straight into your Clippers HQ app. You can now delete ntfy!",
+            APP_URL,
+            "clippers-test"
+        )
+        if not ok:
+            print("[warn] TEST_PUSH could not send via Web Push. Check VAPID_PRIVATE_KEY and PUSH_SUBSCRIPTION secrets.")
         return
 
     breaking = [a for a in articles if a.get("is_breaking")]
@@ -592,35 +649,48 @@ def maybe_send_breaking_alert(articles):
         print("[info] Already sent push alert for this breaking story. Skipping duplicate.")
         return
 
-    msg = f"{top.get('summary', '')}\n\nWhy it matters: {top.get('why_it_matters', '')}".strip()
-    ntfy_url = f"https://ntfy.sh/{urllib.parse.quote(NTFY_TOPIC)}"
-    req = urllib.request.Request(
-        ntfy_url,
-        data=msg.encode("utf-8"),
-        headers={
-            "Title": f"CLIPPERS BREAKING: {headline[:90]}",
-            "Priority": "high",
-            "Tags": "basketball,rotating_light",
-            "Click": APP_URL
-        },
-        method="POST"
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            print(f"[info] Sent ntfy breaking alert! Status: {resp.status}")
+    msg = f"{top.get('summary', '')} {top.get('why_it_matters', '')}".strip()
+
+    # Primary: Built-in Native Web Push (no ntfy app required)
+    sent = send_native_web_push(f"CLIPPERS BREAKING: {headline[:85]}", msg[:240], APP_URL, "clippers-breaking")
+
+    # Optional fallback: ntfy only if Native Web Push isn't configured yet
+    if not sent and NTFY_TOPIC:
+        ntfy_url = f"https://ntfy.sh/{urllib.parse.quote(NTFY_TOPIC)}"
+        req = urllib.request.Request(
+            ntfy_url,
+            data=msg.encode("utf-8"),
+            headers={
+                "Title": f"CLIPPERS BREAKING: {headline[:90]}",
+                "Priority": "high",
+                "Tags": "basketball,rotating_light",
+                "Click": APP_URL
+            },
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                print(f"[info] Sent ntfy fallback alert! Status: {resp.status}")
+                sent = True
+        except Exception as e:
+            print(f"[warn] Failed to send ntfy fallback alert: {e}")
+
+    if sent:
         os.makedirs(os.path.dirname(ALERT_PATH), exist_ok=True)
         with open(ALERT_PATH, "w", encoding="utf-8") as f:
             json.dump({"last_sig": sig, "headline": headline, "sent_at": datetime.now(timezone.utc).isoformat()}, f, indent=2)
-    except Exception as e:
-        print(f"[warn] Failed to send ntfy alert: {e}")
 
 
 def main():
     pt_now, tz_label = now_pacific()
-    print(f"=== Clippers HQ Scanner starting at {pt_now.strftime('%Y-%m-%d %I:%M %p')} {tz_label} ===")
+    print(f"=== Clippers HQ v2 Scanner starting at {pt_now.strftime('%Y-%m-%d %I:%M %p')} {tz_label} ===")
+
+    if TEST_PUSH:
+        maybe_send_breaking_alert([])
+        return
 
     raw_news = collect_all_news()
-    team_info, upcoming_games = fetch_team_and_schedule()
+    team_info, upcoming_games, recent_games = fetch_team_and_schedule()
     players = fetch_roster()
 
     ai_news = enrich_news_with_gemini(raw_news, team_info)
@@ -632,7 +702,6 @@ def main():
         trade_buzz = ai_news.get("trade_buzz") or []
         dev_spotlight = ai_news.get("dev_spotlight") or {}
     else:
-        # Clean fallback if Gemini key is missing or rate-limited
         articles = [
             {
                 "title": a["title"],
@@ -650,9 +719,8 @@ def main():
         daily_tldr = "Latest Clippers headlines loaded. Check Gemini API key in GitHub Secrets for full AI summaries."
         potd = {}
         trade_buzz = []
-        dev_spotlight = {"player": "Clippers Roster", "summary": "Live stats updated from ESPN."}
+        dev_spotlight = {"player": "Clippers Young Core", "summary": "Live stats updated from ESPN."}
 
-    # Ensure Picture of the Day always has a valid image
     if not potd.get("image_url"):
         for a in raw_news:
             if a.get("image_url"):
@@ -685,6 +753,7 @@ def main():
         "dev_spotlight": dev_spotlight,
         "players": players,
         "upcoming_games": upcoming_games,
+        "recent_games": recent_games,
         "key_dates": KEY_DATES
     }
 
@@ -694,7 +763,7 @@ def main():
     print(f"[info] Saved {DATA_PATH} successfully.")
 
     maybe_send_breaking_alert(articles)
-    print("=== Clippers HQ Scanner complete ===")
+    print("=== Clippers HQ v2 Scanner complete ===")
 
 
 if __name__ == "__main__":
