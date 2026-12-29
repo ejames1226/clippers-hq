@@ -336,7 +336,7 @@ def fetch_player_overview(athlete_id):
             stats["spg"] = fval(["avgsteals", "steals"])
             stats["bpg"] = fval(["avgblocks", "blocks"])
             stats["fg_pct"] = fval(["fieldgoalpct", "fg%"])
-stats["fg3_pct"] = fval(["threepointpct", "threepointfieldgoalpct", "3p%"])
+            stats["fg3_pct"] = fval(["threepointpct", "threepointfieldgoalpct", "3p%"])
             stats["ft_pct"] = fval(["freethrowpct", "ft%"])
             stats["mpg"] = fval(["avgminutes", "minutes"])
             stats["gp"] = int(fval(["gamesplayed", "gp"]))
