@@ -1,6 +1,6 @@
 {
-  "last_updated_pt": "Dec 30, 2026 • 3:31 AM PST",
-  "last_updated_iso": "2026-12-30T03:31:14.908713-08:00",
+  "last_updated_pt": "Dec 30, 2026 • 12:01 PM PST",
+  "last_updated_iso": "2026-12-30T12:01:45.351265-08:00",
   "team": {
     "name": "LA Clippers",
     "record": "6-26",
@@ -26,12 +26,34 @@
   },
   "daily_tldr": "Latest Clippers headlines loaded. Check Gemini API key in GitHub Secrets for full AI summaries.",
   "picture_of_the_day": {
-    "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910228.png?templateId=espn.applewatch.awayhome.1",
-    "caption": "Los Angeles takes on Cleveland, aims to break 3-game slide",
+    "image_url": "https://a.espncdn.com/photo/2026/1230/261230_nba_power_rankings_new_16x9_576x324.jpg",
+    "caption": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
     "source": "ESPN",
-    "article_url": "http://www.espn.com/nba/preview?gameId=401910228"
+    "article_url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
   },
   "articles": [
+    {
+      "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
+      "source": "ESPN",
+      "published": "2026-12-30T19:10:28Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+      "image_url": "https://a.espncdn.com/photo/2026/1230/261230_nba_power_rankings_new_16x9_576x324.jpg"
+    },
+    {
+      "title": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
+      "source": "ESPN",
+      "published": "2026-12-30T13:19:30Z",
+      "category": "Game Recap",
+      "is_breaking": false,
+      "summary": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
+      "why_it_matters": "Latest headline from verified Clippers coverage.",
+      "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
+      "image_url": "https://a.espncdn.com/photo/2026/1229/r1765283_608x342_16-9.jpg"
+    },
     {
       "title": "Los Angeles takes on Cleveland, aims to break 3-game slide",
       "source": "ESPN",
@@ -96,28 +118,6 @@
       "summary": "— Tyrese Maxey scored a season-high 39 points, hitting a season-best seven 3-pointers, and the Philadelphia 76ers without LeBron James beat the short-handed yet scrappy Los Angeles Clippers 119-117 on Sunday night.",
       "why_it_matters": "Latest headline from verified Clippers coverage.",
       "url": "http://www.espn.com/nba/recap?gameId=401910205",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
-    },
-    {
-      "title": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-      "source": "ESPN",
-      "published": "2026-12-28T04:45:14Z",
-      "category": "Game Recap",
-      "is_breaking": false,
-      "summary": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "https://www.espn.com/video/clip/_/id/50897904/game-highlights",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1228/6383056e-679c-4cbe-9046-cdc4f40fce6e/6383056e-679c-4cbe-9046-cdc4f40fce6e.jpg"
-    },
-    {
-      "title": "Lopez and Los Angeles take on the 76ers in non-conference play",
-      "source": "ESPN",
-      "published": "2026-12-27T07:43:32Z",
-      "category": "Game Recap",
-      "is_breaking": false,
-      "summary": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
-      "why_it_matters": "Latest headline from verified Clippers coverage.",
-      "url": "http://www.espn.com/nba/preview?gameId=401910205",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
     }
   ],
