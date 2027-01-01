@@ -1,6 +1,6 @@
 {
-  "last_updated_pt": "Dec 31, 2026 • 7:30 PM PST",
-  "last_updated_iso": "2026-12-31T19:30:29.796671-08:00",
+  "last_updated_pt": "Jan 1, 2027 • 4:07 AM PST",
+  "last_updated_iso": "2027-01-01T04:07:32.597376-08:00",
   "team": {
     "name": "LA Clippers",
     "record": "6-27",
@@ -24,109 +24,98 @@
       "lac_won": false
     }
   },
-  "daily_tldr": "The Clippers wrapped up 2026 sliding further down the standings with a 135-123 loss to the Cavaliers, dropping their record to 6-27. Donovan Mitchell poured in a season-high 42 points to hand Los Angeles their fourth straight defeat.",
+  "daily_tldr": "The Clippers are mired in a tough 4-game losing streak, slipping to 6-27 after hard-fought losses to the Cavaliers and Pacers. Roster adjustments from recent blockbusters continue to shake up the rotation as the team looks to find its footing.",
   "picture_of_the_day": {
     "image_url": "https://a.espncdn.com/photo/2026/1230/261230_nba_power_rankings_new_16x9_576x324.jpg",
-    "caption": "The league resets its power rankings as the Clippers continue searching for answers near the bottom of the Western Conference.",
+    "caption": "The NBA landscape shifts as the league updates its power rankings heading into 2027 following major trade moves.",
     "source": "ESPN",
     "article_url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
   },
   "articles": [
     {
-      "title": "Cavs sink Clippers 135-123 to close 2026",
-      "source": "Yahoo Sports",
+      "title": "Cavs Outlast Clippers 135-123 Behind Mitchell's 42",
+      "source": "ESPN",
       "published": "Dec 31",
       "category": "Game Recap",
       "is_breaking": false,
       "breaking_reason": "",
-      "summary": "Donovan Mitchell lit up the Clippers with a season-high 42 points as Cleveland controlled the game from start to finish. The loss brings an end to a rough 2026 calendar year for Los Angeles.",
-      "why_it_matters": "Defensive leaks continue to expose this roster, making every night a heavy lift as the losses mount.",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-beat-clippers-135-123-222357979.html",
-      "image_url": ""
+      "summary": "Donovan Mitchell erupted for a season-high 42 points and nine assists to lead the Cavaliers past the Clippers on Thursday. Los Angeles fought hard offensively but struggled to contain Cleveland's surging starting unit.",
+      "why_it_matters": "Defensive lapses continue to plague the Clippers, deepening their losing skid as they search for reliable stops down the stretch.",
+      "url": "http://www.espn.com/nba/recap?gameId=401910228",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910228.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Pacers pull off stunning 40-point 4th quarter comeback",
+      "title": "Pacers Rally to Stun Clippers on Oubre's Late 3",
       "source": "ESPN",
       "published": "Dec 30",
       "category": "Game Recap",
       "is_breaking": false,
       "breaking_reason": "",
-      "summary": "Kelly Oubre Jr. hit a game-winning three-pointer to cap a massive Indiana rally as the Pacers erased a 23-point deficit. Indiana put up 40 points in the final frame to stun the short-handed Clippers 120-118.",
-      "why_it_matters": "Failing to close out games with large leads highlights the team's depth and late-game execution issues.",
+      "summary": "Kelly Oubre Jr. hit a game-winning 3-pointer as the Pacers erased a 23-point deficit with a 40-point fourth quarter. Indiana stunned the Clippers 120-118 in a brutal collapse for Los Angeles.",
+      "why_it_matters": "Collapsing after building massive leads highlights severe closing issues for this short-handed roster.",
       "url": "http://www.espn.com/nba/recap?gameId=401910213",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910213.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Maxey drops 39 as 76ers edge scrappy Clippers",
+      "title": "Maxey Edges Scrappy Clippers with 39 Points",
       "source": "ESPN",
       "published": "Dec 28",
       "category": "Game Recap",
       "is_breaking": false,
       "breaking_reason": "",
-      "summary": "Tyrese Maxey erupted for 39 points and seven triples to lift Philadelphia past a fighting Clippers squad 119-117. Los Angeles played hard despite being short-handed but failed to slow down Maxey down the stretch.",
-      "why_it_matters": "The team continues to scrap despite missing key pieces, but moral victories aren't moving the needle on a 6-27 record.",
+      "summary": "Tyrese Maxey poured in 39 points and drained seven 3-pointers to lift the 76ers past a gritty Clippers squad 119-117. Los Angeles played hard despite being short-handed but fell just short in the clutch.",
+      "why_it_matters": "Shows the squad's fighting spirit even when undermanned, though moral victories don't help the 6-27 record.",
       "url": "http://www.espn.com/nba/recap?gameId=401910205",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910205.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Grizzlies cruise past Clippers 122-100",
+      "title": "Grizzlies Cruise Past Clippers 122-100",
       "source": "ESPN",
       "published": "Dec 27",
       "category": "Game Recap",
       "is_breaking": false,
       "breaking_reason": "",
-      "summary": "Cam Spencer tallied 20 points and 11 assists while Taylor Hendricks added a career-high 23 points off the bench for Memphis. The Grizzlies controlled the tempo entirely to easily dispatch Los Angeles.",
-      "why_it_matters": "Getting blown out at home by conference rivals underlines the talent gap the front office must address.",
+      "summary": "Cam Spencer tallied 20 points and 11 assists while Taylor Hendricks added 23 off the bench as Memphis comfortably defeated Los Angeles. The Grizzlies controlled the tempo throughout the matchup.",
+      "why_it_matters": "Exposed depth issues on the bench as the Clippers failed to match Memphis' energy on either end.",
       "url": "http://www.espn.com/nba/recap?gameId=401910194",
       "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910194.png?templateId=espn.applewatch.awayhome.1"
     },
     {
-      "title": "Grading the recent blockbuster trade with Aaron Gordon",
+      "title": "Grading the Big Blockbuster Trades",
       "source": "ESPN",
       "published": "Dec 29",
       "category": "Trades",
       "is_breaking": true,
-      "breaking_reason": "Analysis and grades drop for the blockbuster deal bringing Aaron Gordon to Los Angeles.",
-      "summary": "Analysts evaluated the major trade package that sent Aaron Gordon, Nnaji, and draft picks to the Clippers in exchange for Rui Hachimura, Jones, and Dunn. The deal signals a shifting roster philosophy as the team retools.",
-      "why_it_matters": "Gordon's arrival injects frontcourt muscle and playoff experience, giving fans a new focal point for the rest of the season.",
+      "breaking_reason": "Major roster overhaul involving Aaron Gordon and incoming assets directly alters the Clippers' trajectory.",
+      "summary": "Analysts break down the blockbuster trade that sent Aaron Gordon, Nnaji, and picks to the Clippers in exchange for Hachimura, Jones, and Dunn. The deal reshapes the frontcourt rotation and long-term asset pool.",
+      "why_it_matters": "Aaron Gordon's integration is pivotal for changing the identity and physicality of this struggling team.",
       "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
       "image_url": "https://a.espncdn.com/photo/2026/1217/r1761048_608x342_16-9.jpg"
-    },
-    {
-      "title": "Clippers weather storm as Curry plays through injury",
-      "source": "ESPN",
-      "published": "Dec 24",
-      "category": "Game Recap",
-      "is_breaking": false,
-      "breaking_reason": "",
-      "summary": "Stephen Curry returned with 32 points but was visibly hampered by a shooting elbow injury in Golden State's loss to the Clippers. Los Angeles took advantage of the Warriors' compromised star to secure a gritty win.",
-      "why_it_matters": "Capitalizing on opponent injuries has been rare for this squad, making this gritty win a brief bright spot.",
-      "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
-      "image_url": "https://a.espncdn.com/photo/2026/1224/r1763873_1296x729_16-9.jpg"
     }
   ],
   "trade_buzz": [
     {
-      "headline": "Assessing the Aaron Gordon trade impact",
+      "headline": "Evaluating the Aaron Gordon Blockbuster Impact",
       "heat": "High",
-      "summary": "The trade bringing Aaron Gordon and draft capital to Los Angeles shifts the team's long-term blueprint. Analysts are closely watching how quickly Gordon can anchor the frontcourt.",
+      "summary": "With Aaron Gordon newly acquired via trade alongside draft capital, front office scouts are monitoring how quickly he can anchor the frontcourt. Analysts are grading the deal's long-term implications for the franchise's rebuild.",
       "players_mentioned": [
         "Aaron Gordon",
         "Rui Hachimura"
       ]
     },
     {
-      "headline": "More roster shakeups expected ahead of deadline",
+      "headline": "Roster Shuffling Continues Around the Margins",
       "heat": "Medium",
-      "summary": "Sitting near the bottom of the West at 6-27, the front office is expected to remain active on the trade market. Additional veteran pieces could be moved to accumulate more future assets.",
+      "summary": "Following recent trades involving depth pieces like Jones and Dunn, management is keeping lines open for more minor tweaks. The front office is weighing future draft assets against immediate roster needs.",
       "players_mentioned": [
-        "Aaron Gordon"
+        "Tyus Jones",
+        "Kris Dunn"
       ]
     }
   ],
   "dev_spotlight": {
     "player": "Taylor Hendricks",
-    "summary": "Though currently excelling elsewhere, young players like Hendricks highlight the type of high-upside talent the Clippers need to target. Developing internal youthful energy is vital as the franchise navigates a tough rebuilding phase."
+    "summary": "Though recently starring for opponents off the bench, young forwards across the league highlight the type of athletic growth the Clippers are trying to cultivate in their own developmental pipeline. Finding consistent minutes and production for young talent remains a primary focus for the coaching staff."
   },
   "players": [
     {
@@ -144,16 +133,16 @@
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 18.9,
+        "ppg": 19.0,
         "rpg": 2.0,
-        "apg": 6.8,
-        "spg": 0.8,
+        "apg": 6.7,
+        "spg": 0.7,
         "bpg": 0.2,
-        "fg_pct": 46.8,
-        "fg3_pct": 36.6,
-        "ft_pct": 84.5,
-        "mpg": 31.4,
-        "gp": 28
+        "fg_pct": 47.1,
+        "fg3_pct": 37.1,
+        "ft_pct": 85.1,
+        "mpg": 31.2,
+        "gp": 29
       },
       "last5": [
         {
@@ -193,15 +182,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Darius Garland operates as the primary table-setter and floor spacer for the Clippers, averaging 18.9 points and 6.8 assists per game. His recent 5-game stretch highlights high-variance playmaking, capped by a brilliant 18-point, 13-assist performance against the Pacers.",
-        "development_watch": "Garland continues to refine his decision-making under defensive pressure, balancing his perimeter shooting with aggressive paint penetration. He must iron out erratic scoring nights, such as his brief 8-minute outing against Golden State, to stabilize the starting backcourt.",
-        "trade_and_contract": "At $42.2M, his massive salary commands high-level production, firmly locking him in as a foundational piece of the team's core rather than a standard trade asset. The Clippers need his steady hand to anchor their offense through late-game volatility.",
+        "role_and_form": "Darius Garland operates as the primary table-setter and dynamic scoring guard for the Clippers, averaging 19.0 points and 6.7 assists. Over his last 5 games, he's shown elite playmaking flashes, notably dropping 13 assists against Indiana despite a minor dud versus Golden State.",
+        "development_watch": "At 26 with strong efficiency (47.1% FG, 37.1% 3PT), he is entering his prime scoring windows. Watch his defensive consistency and nightly shooting volume to gauge his true Tier-1 status.",
+        "trade_and_contract": "Carrying a hefty $42.2M salary, Garland is a high-salaried centerpiece of the franchise. Given recent roster overhauls and big blockbuster trade murmurs, he represents either the franchise cornerstone or a massive movable asset.",
         "ratings": {
-          "offense": 85,
-          "defense": 68,
+          "offense": 86,
+          "defense": 72,
           "playmaking": 88,
-          "dev_upside": 75,
-          "trade_buzz": 40
+          "dev_upside": 80,
+          "trade_buzz": 75
         }
       }
     },
@@ -220,16 +209,16 @@
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 16.2,
+        "ppg": 15.8,
         "rpg": 4.4,
-        "apg": 4.0,
+        "apg": 3.9,
         "spg": 0.7,
         "bpg": 0.5,
-        "fg_pct": 40.1,
-        "fg3_pct": 31.7,
-        "ft_pct": 89.2,
-        "mpg": 30.0,
-        "gp": 15
+        "fg_pct": 39.7,
+        "fg3_pct": 29.7,
+        "ft_pct": 88.2,
+        "mpg": 29.6,
+        "gp": 16
       },
       "last5": [
         {
@@ -269,15 +258,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Brandon Ingram handles a secondary scoring and isolation wing role, though his current season production sits at a modest 16.2 points per game across 15 appearances. His recent outings reflect steady minutes but inconsistent scoring punch, highlighted by a quiet 6-point night versus Denver.",
-        "development_watch": "Ingram is searching for reliable shooting rhythm, currently managing a subpar 40.1% from the field and 31.7% from deep. Re-establishing his midrange dominance and defensive engagement will be vital as he builds chemistry.",
-        "trade_and_contract": "Carrying a hefty $40.0M price tag at age 29, his contract presents a complex evaluation for the front office regarding long-term roster construction. He remains a high-salary veteran piece whose future could pivot depending on the team's competitive trajectory.",
+        "role_and_form": "Brandon Ingram handles a secondary scoring and isolation wing role, though efficiency has dipped to 39.7% from the field and 15.8 PPG this season. His last 5 games reflect modest scoring outputs capped by a 19-point performance against Memphis.",
+        "development_watch": "Now 29 with 11 years of experience, Ingram needs to rediscover his perimeter stroke (29.7% from deep) to maximize spacing. His mid-range comfort remains intact, but shot selection under pressure needs refining.",
+        "trade_and_contract": "With a $40.0M price tag, his contract sits squarely in max-salary territory, heavily scrutinized given recent trade blockbusters. He functions as a high-stakes trade chip or a veteran piece needing a bounce-back stretch.",
         "ratings": {
-          "offense": 82,
-          "defense": 65,
-          "playmaking": 74,
+          "offense": 81,
+          "defense": 70,
+          "playmaking": 78,
           "dev_upside": 60,
-          "trade_buzz": 70
+          "trade_buzz": 88
         }
       }
     },
@@ -296,16 +285,16 @@
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 13.2,
-        "rpg": 5.1,
-        "apg": 1.7,
+        "ppg": 13.0,
+        "rpg": 5.0,
+        "apg": 1.6,
         "spg": 0.6,
         "bpg": 1.0,
-        "fg_pct": 49.8,
-        "fg3_pct": 43.0,
-        "ft_pct": 77.5,
-        "mpg": 24.2,
-        "gp": 32
+        "fg_pct": 50.0,
+        "fg3_pct": 42.1,
+        "ft_pct": 77.8,
+        "mpg": 24.0,
+        "gp": 33
       },
       "last5": [
         {
@@ -345,15 +334,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Brook Lopez anchors the frontcourt as a stretch-five threat, chipping in 13.2 points and 1.0 block per game with elite floor-spacing gravity. He has been a bright spot recently, highlighted by a strong 21-point performance against the 76ers.",
-        "development_watch": "Lopez remains a lethal catch-and-shoot threat, knocking down 43.0% of his three-pointers to punish sagging defenses. Maintaining his lateral mobility defensively at age 38 is the primary challenge for his longevity.",
-        "trade_and_contract": "At a bargain $8.8M contract value, Lopez is an exceptional bargain and a vital locker-room veteran presence for this roster. He projects as a stable rotation anchor rather than a trade piece.",
+        "role_and_form": "Brook Lopez serves as the veteran stretch-five spacer and rim protector, chipping in 13.0 points and a stellar 42.1% clip from beyond the arc. He's maintained strong recent form, including a 21-point outburst against Philadelphia.",
+        "development_watch": "Entering his 19th season at age 38, Lopez relies heavily on elite positional IQ and three-point gravity. His rebounding numbers (5.0 RPG) are modest, but his floor-spacing impact remains elite for a backup/starting center hybrid.",
+        "trade_and_contract": "Signed to a bargain $8.8M deal, Lopez is an exceptional value contract and an absolute luxury for any contender. He is a stable presence amid frontcourt shuffles.",
         "ratings": {
-          "offense": 79,
-          "defense": 81,
+          "offense": 80,
+          "defense": 79,
           "playmaking": 62,
           "dev_upside": 40,
-          "trade_buzz": 30
+          "trade_buzz": 50
         }
       }
     },
@@ -368,20 +357,20 @@
       "experience": "Rookie",
       "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png",
-      "salary": "Standard NBA Deal",
+      "salary": "$9.7M",
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 11.6,
-        "rpg": 3.5,
-        "apg": 2.4,
-        "spg": 0.6,
+        "ppg": 11.8,
+        "rpg": 3.4,
+        "apg": 2.5,
+        "spg": 0.7,
         "bpg": 0.1,
-        "fg_pct": 33.8,
-        "fg3_pct": 32.1,
-        "ft_pct": 87.2,
+        "fg_pct": 34.3,
+        "fg3_pct": 31.9,
+        "ft_pct": 86.9,
         "mpg": 21.8,
-        "gp": 31
+        "gp": 32
       },
       "last5": [
         {
@@ -421,15 +410,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Keaton Wagler has provided valuable perimeter scoring and energy off the bench as a rookie, averaging 11.6 points per game. He has caught fire over his last five games, including standout 19-point and 21-point showings against Philadelphia and Indiana.",
-        "development_watch": "Wagler is adjusting to the speed of the NBA game, showing flashes of high-level scoring confidence despite a modest 33.8% field goal percentage. Refining his shot selection and defensive consistency will fast-track his development.",
-        "trade_and_contract": "Signed to a standard rookie deal, he represents cheap, high-upside depth that the Clippers will undoubtedly want to develop internally. He is an untouchable piece for the future.",
+        "role_and_form": "Rookie Keaton Wagler has earned consistent rotation minutes, providing an injection of perimeter scoring with 11.8 PPG. He's flashed tremendous recent momentum, highlighted by a 21-point game against the Pacers and a 19-point outing versus the 76ers.",
+        "development_watch": "While his overall field goal percentage sits at 34.3%, his willingness to hunt shots and distribute (6 assists recently vs. CLE) highlights rapid maturation. Refining shot selection will unlock major offensive efficiency.",
+        "trade_and_contract": "Making $9.7M on a rookie deal, Wagler is locked in as a long-term developmental prospect. The front office views him as an untouchable piece of the future core.",
         "ratings": {
-          "offense": 74,
-          "defense": 58,
-          "playmaking": 65,
-          "dev_upside": 86,
-          "trade_buzz": 25
+          "offense": 73,
+          "defense": 65,
+          "playmaking": 68,
+          "dev_upside": 88,
+          "trade_buzz": 45
         }
       }
     },
@@ -448,16 +437,16 @@
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 10.9,
+        "ppg": 10.8,
         "rpg": 5.3,
         "apg": 2.6,
         "spg": 0.7,
-        "bpg": 0.5,
-        "fg_pct": 41.9,
-        "fg3_pct": 25.0,
-        "ft_pct": 80.5,
-        "mpg": 28.1,
-        "gp": 28
+        "bpg": 0.4,
+        "fg_pct": 41.5,
+        "fg3_pct": 25.3,
+        "ft_pct": 80.9,
+        "mpg": 27.8,
+        "gp": 29
       },
       "last5": [
         {
@@ -497,15 +486,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Gordon must continue to adapt his cutting and playmaking to fit the Clippers' offensive system, especially while his perimeter shooting remains a work in progress at 25.0% from deep. His athletic slashing remains his primary offensive weapon.",
-        "trade_and_contract": "Making $33.7M, Gordon is a high-priced, established veteran brought in specifically to reshape the team's frontcourt identity following the blockbuster deal. He is firmly entrenched as a core piece.",
+        "role_and_form": "Aaron Gordon acts as the physical, high-energy forward who cuts, crashes, and defends multiple positions while chipping in 10.8 PPG. His last 5 games have been productive, featuring a 21-point game against Indiana and a strong 19-point night against Golden State.",
+        "development_watch": "Gordon's outside shooting has dipped to 25.3% from deep, making him more reliant on interior scoring and transition play. His defensive versatility and playmaking out of the high post (7 assists vs. PHI) keep him vital.",
+        "trade_and_contract": "At $33.7M, his contract is significant, positioning him as a high-end starter whose versatility makes him a focal point in trade discussions or a playoff-tested anchor.",
         "ratings": {
           "offense": 76,
-          "defense": 83,
-          "playmaking": 72,
-          "dev_upside": 55,
-          "trade_buzz": 75
+          "defense": 82,
+          "playmaking": 74,
+          "dev_upside": 62,
+          "trade_buzz": 80
         }
       }
     },
@@ -520,7 +509,7 @@
       "experience": "4 yrs",
       "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396818.png",
-      "salary": "$2.5M",
+      "salary": "$5.3M",
       "status": "Out",
       "injury_note": "",
       "stats": {
@@ -573,15 +562,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Jordan Miller serves as a versatile rotational wing who brings dependable secondary scoring, currently sidelined with an injury after logging 60 games. Before his absence, he posted solid outings like a 16-point night against Oklahoma City.",
-        "development_watch": "Miller has shown steady growth in his efficiency, boasting a strong 53.1% shooting clip from the field. Upon return, he will need to pick up right where he left off to secure consistent wing minutes.",
-        "trade_and_contract": "At a team-friendly $2.5M salary, Miller offers immense value as an affordable depth piece locked into a multi-year trajectory. He is a valuable rotation asset rather than a primary trade chip.",
+        "role_and_form": "Jordan Miller provides reliable wing depth and defensive grit, averaging 10.0 points on efficient 53.1% shooting before landing on the injury report. His prior stretch showcased strong multi-cat contributions, including 16 points and 6 assists against Oklahoma City.",
+        "development_watch": "At 26, Miller has solidified his baseline as a smart, low-mistake rotation piece who rarely forces the action. Monitoring his return from injury will be key to stabilizing the bench wing rotation.",
+        "trade_and_contract": "On a very team-friendly $5.3M deal, Miller represents high-value depth for the Clippers. He's firmly in the core rotation picture moving forward.",
         "ratings": {
-          "offense": 72,
-          "defense": 70,
-          "playmaking": 64,
+          "offense": 74,
+          "defense": 76,
+          "playmaking": 68,
           "dev_upside": 70,
-          "trade_buzz": 35
+          "trade_buzz": 55
         }
       }
     },
@@ -600,16 +589,16 @@
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 8.6,
-        "rpg": 4.6,
-        "apg": 2.8,
+        "ppg": 8.7,
+        "rpg": 4.5,
+        "apg": 2.7,
         "spg": 0.8,
         "bpg": 0.0,
-        "fg_pct": 37.3,
-        "fg3_pct": 36.1,
-        "ft_pct": 82.6,
-        "mpg": 25.4,
-        "gp": 26
+        "fg_pct": 37.4,
+        "fg3_pct": 36.4,
+        "ft_pct": 84.6,
+        "mpg": 25.3,
+        "gp": 27
       },
       "last5": [
         {
@@ -649,15 +638,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Strus is working to stabilize his shooting percentages, currently sitting at 37.3% from the floor despite a respectable 36.1% clip from beyond the arc. His high-motor cutting and rebounding help compensate for cold shooting nights.",
-        "trade_and_contract": "Earning $16.7M, Strus commands a mid-tier veteran salary that makes him a realistic matching piece should the Clippers look to tweak their roster around the margins. However, his floor-spacing skillset keeps him valuable in the rotation.",
+        "role_and_form": "Max Strus supplies floor-stretching gravity and secondary hustle, averaging 8.7 PPG and shooting 36.4% from deep. He put together a strong recent performance with an 18-point, 4-assist night against the Warriors.",
+        "development_watch": "While his field goal percentage sits at 37.4% overall, his constant movement and deep-range threat force defenses to stay honest. He needs to stabilize his shooting consistency to secure heavy closing minutes.",
+        "trade_and_contract": "With a $16.7M salary, Strus occupies a mid-tier veteran contract that doubles as a valuable matching piece in potential trades. He provides steady, playoff-tested skill on the wing.",
         "ratings": {
-          "offense": 73,
-          "defense": 67,
-          "playmaking": 65,
-          "dev_upside": 50,
-          "trade_buzz": 60
+          "offense": 75,
+          "defense": 70,
+          "playmaking": 69,
+          "dev_upside": 58,
+          "trade_buzz": 68
         }
       }
     },
@@ -672,7 +661,7 @@
       "experience": "15 yrs",
       "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6580.png",
-      "salary": "$5.6M",
+      "salary": "$6.4M",
       "status": "Out",
       "injury_note": "",
       "stats": {
@@ -725,15 +714,91 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Beal's primary focus is returning to full health and regaining his explosive downhill scoring ability. His 36.8% shooting from three shows he can still punish defenses when left open.",
-        "trade_and_contract": "At a bargain $5.6M salary, his contract is low-risk, but durability concerns heavily impact his reliability. He acts as a luxury depth piece rather than a primary team-building block.",
+        "role_and_form": "Bradley Beal provides instant scoring punch in limited action (8.2 PPG in 6 games), currently sidelined with an injury. His recent stretch before going down featured efficient 12-point outings against Phoenix and Miami.",
+        "development_watch": "At 33 with extensive mileage, health and defensive mobility are the primary concerns for his late-career trajectory. When on the floor, his scoring instincts and playmaking remain sharp.",
+        "trade_and_contract": "Earning a modest $6.4M this season, his contract makes him a low-risk, high-reward veteran flyer. He is essentially an expiring luxury piece on the bench.",
         "ratings": {
-          "offense": 75,
-          "defense": 60,
-          "playmaking": 62,
+          "offense": 78,
+          "defense": 62,
+          "playmaking": 70,
           "dev_upside": 40,
-          "trade_buzz": 45
+          "trade_buzz": 60
+        }
+      }
+    },
+    {
+      "id": "5108024",
+      "name": "Yanic Konan Niederhauser",
+      "position": "C",
+      "jersey": "14",
+      "age": 23,
+      "height": "6' 11\"",
+      "weight": "242 lbs",
+      "experience": "2 yrs",
+      "is_young_core": true,
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png",
+      "salary": "$2.9M",
+      "status": "Active",
+      "injury_note": "",
+      "stats": {
+        "ppg": 7.2,
+        "rpg": 4.6,
+        "apg": 0.4,
+        "spg": 0.3,
+        "bpg": 0.9,
+        "fg_pct": 57.9,
+        "fg3_pct": 28.6,
+        "ft_pct": 69.2,
+        "mpg": 15.1,
+        "gp": 12
+      },
+      "last5": [
+        {
+          "opp": "GS",
+          "pts": 8,
+          "reb": 0,
+          "ast": 0,
+          "min": 15
+        },
+        {
+          "opp": "MEM",
+          "pts": 7,
+          "reb": 0,
+          "ast": 2,
+          "min": 14
+        },
+        {
+          "opp": "PHI",
+          "pts": 9,
+          "reb": 0,
+          "ast": 0,
+          "min": 13
+        },
+        {
+          "opp": "IND",
+          "pts": 6,
+          "reb": 0,
+          "ast": 0,
+          "min": 17
+        },
+        {
+          "opp": "CLE",
+          "pts": 21,
+          "reb": 0,
+          "ast": 1,
+          "min": 20
+        }
+      ],
+      "ai_deep_dive": {
+        "role_and_form": "Yanic Konan Niederhauser is an emerging rim-running center who provides explosive verticality and shot-blocking (0.9 BPG) in limited minutes. He turned heads recently with a massive 21-point explosion against Cleveland.",
+        "development_watch": "Shooting 57.9% from the floor, his efficiency inside is promising, though his perimeter shooting and free-throw percentage (69.2%) need refinement. His rapid development is a bright spot for the frontcourt.",
+        "trade_and_contract": "At just $2.9M, his contract is an absolute steal for a productive young center. He is firmly a developmental cornerstone for the franchise's future.",
+        "ratings": {
+          "offense": 70,
+          "defense": 75,
+          "playmaking": 50,
+          "dev_upside": 82,
+          "trade_buzz": 50
         }
       }
     },
@@ -752,16 +817,16 @@
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 7.1,
-        "rpg": 4.5,
-        "apg": 1.5,
+        "ppg": 7.0,
+        "rpg": 4.4,
+        "apg": 1.4,
         "spg": 1.1,
         "bpg": 0.8,
-        "fg_pct": 60.6,
+        "fg_pct": 60.7,
         "fg3_pct": 30.0,
         "ft_pct": 61.1,
-        "mpg": 16.1,
-        "gp": 26
+        "mpg": 15.8,
+        "gp": 27
       },
       "last5": [
         {
@@ -802,14 +867,14 @@
       ],
       "ai_deep_dive": {
         "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Jackson excels as an ultra-efficient finisher when given the opportunity, shooting 60.6% from the field. He needs to clean up his foul-prone tendencies to carve out a more permanent rotation spot.",
-        "trade_and_contract": "At $7.0M, his contract is affordable, making him a solid backup center option who could attract external interest if the Clippers pivot toward younger frontcourt pieces.",
+        "development_watch": "Shooting 60.7% from the field, Jackson maximizes his touches through rolls and putbacks, though his free-throw shooting (61.1%) limits his late-game utility. Expanding his defensive discipline without fouling is his next step.",
+        "trade_and_contract": "Making $7.0M, his contract provides cost-controlled frontcourt athleticism. He serves as solid depth with tradable appeal.",
         "ratings": {
           "offense": 68,
-          "defense": 76,
-          "playmaking": 52,
+          "defense": 78,
+          "playmaking": 55,
           "dev_upside": 68,
-          "trade_buzz": 50
+          "trade_buzz": 52
         }
       }
     },
@@ -824,20 +889,20 @@
       "experience": "2 yrs",
       "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702352.png",
-      "salary": "$2.2M",
+      "salary": "$2.7M",
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 6.9,
+        "ppg": 6.8,
         "rpg": 2.2,
-        "apg": 1.6,
+        "apg": 1.7,
         "spg": 0.7,
         "bpg": 0.1,
-        "fg_pct": 40.1,
-        "fg3_pct": 40.7,
+        "fg_pct": 39.4,
+        "fg3_pct": 40.5,
         "ft_pct": 89.3,
-        "mpg": 19.9,
-        "gp": 31
+        "mpg": 20.2,
+        "gp": 32
       },
       "last5": [
         {
@@ -877,15 +942,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Sanders boasts an elite 40.7% three-point mark and an 89.3% free-throw clip, proving he can shoot the basketball efficiently. Expanding his playmaking portfolio is the next step in his development.",
-        "trade_and_contract": "Making $2.2M, his minimal salary makes him a low-cost, high-value asset on the books. The Clippers view him as a developing prospect with room to grow into a permanent rotation role.",
+        "role_and_form": "Kobe Sanders functions as a steady backcourt reserve who can shoot the lights out from deep (40.5% 3PT). He's had impactful flashes recently, including a 16-point game against Golden State and 15 points against Philadelphia.",
+        "development_watch": "At 24, Sanders is quietly carving out a niche as a high-percentage floor spacer. Improving his overall field goal efficiency (39.4%) will solidify his rotation security.",
+        "trade_and_contract": "On a cheap $2.7M deal, he represents exceptional roster value and a low-cost rotation guard. He's safe as a developmental depth piece.",
         "ratings": {
-          "offense": 70,
-          "defense": 62,
-          "playmaking": 58,
+          "offense": 71,
+          "defense": 67,
+          "playmaking": 62,
           "dev_upside": 74,
-          "trade_buzz": 30
+          "trade_buzz": 40
         }
       }
     },
@@ -904,16 +969,16 @@
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 6.4,
+        "ppg": 6.5,
         "rpg": 3.1,
-        "apg": 0.9,
+        "apg": 1.0,
         "spg": 0.6,
         "bpg": 0.1,
-        "fg_pct": 45.4,
-        "fg3_pct": 45.2,
-        "ft_pct": 74.2,
-        "mpg": 15.4,
-        "gp": 25
+        "fg_pct": 46.3,
+        "fg3_pct": 46.7,
+        "ft_pct": 71.9,
+        "mpg": 15.7,
+        "gp": 26
       },
       "last5": [
         {
@@ -953,91 +1018,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Dick's shooting efficiency is stellar, scorching the nets at 45.2% from beyond the arc. Continuing to add strength to handle physical defensive switches will unlock more consistent minutes.",
-        "trade_and_contract": "At $7.1M, his contract is an absolute steal for a young marksman of his caliber. He is a priority developmental piece for the Clippers' perimeter rotation.",
+        "role_and_form": "Gradey Dick offers elite perimeter marksmanship, shooting an incredible 46.7% from beyond the arc while chipping in 6.5 PPG. His recent form includes a clean 14-point night against the 76ers.",
+        "development_watch": "Dick's shooting gravity is unmatched among bench options, though his physical defense and playmaking remain works in progress. Continued growth as a secondary cutter will boost his overall impact.",
+        "trade_and_contract": "At $7.1M, his contract is heavily team-favorable for an elite specialist shooter. He is a prized young asset for the Clippers' floor-spacing schemes.",
         "ratings": {
-          "offense": 74,
-          "defense": 59,
-          "playmaking": 55,
+          "offense": 75,
+          "defense": 63,
+          "playmaking": 58,
           "dev_upside": 78,
-          "trade_buzz": 35
-        }
-      }
-    },
-    {
-      "id": "5108024",
-      "name": "Yanic Konan Niederhauser",
-      "position": "C",
-      "jersey": "14",
-      "age": 23,
-      "height": "6' 11\"",
-      "weight": "242 lbs",
-      "experience": "2 yrs",
-      "is_young_core": true,
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png",
-      "salary": "$2.9M",
-      "status": "Active",
-      "injury_note": "",
-      "stats": {
-        "ppg": 5.9,
-        "rpg": 4.2,
-        "apg": 0.4,
-        "spg": 0.3,
-        "bpg": 0.9,
-        "fg_pct": 54.3,
-        "fg3_pct": 16.7,
-        "ft_pct": 63.6,
-        "mpg": 14.6,
-        "gp": 11
-      },
-      "last5": [
-        {
-          "opp": "GS",
-          "pts": 8,
-          "reb": 0,
-          "ast": 0,
-          "min": 15
-        },
-        {
-          "opp": "MEM",
-          "pts": 7,
-          "reb": 0,
-          "ast": 2,
-          "min": 14
-        },
-        {
-          "opp": "PHI",
-          "pts": 9,
-          "reb": 0,
-          "ast": 0,
-          "min": 13
-        },
-        {
-          "opp": "IND",
-          "pts": 6,
-          "reb": 0,
-          "ast": 0,
-          "min": 17
-        },
-        {
-          "opp": "CLE",
-          "pts": 21,
-          "reb": 0,
-          "ast": 1,
-          "min": 20
-        }
-      ],
-      "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Niederhauser converts at a high rate inside the paint with a 54.3% field goal percentage, though his perimeter jumper remains unproven. Developing a consistent defensive positioning baseline will help stabilize his minutes.",
-        "trade_and_contract": "Carrying a cheap $2.9M salary, he is a cost-controlled young center who provides great depth insurance. He acts primarily as a developmental asset for the frontcourt.",
-        "ratings": {
-          "offense": 65,
-          "defense": 74,
-          "playmaking": 45,
-          "dev_upside": 72,
-          "trade_buzz": 40
+          "trade_buzz": 62
         }
       }
     },
@@ -1052,7 +1041,7 @@
       "experience": "Rookie",
       "is_young_core": true,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5075626.png",
-      "salary": "Standard NBA Deal",
+      "salary": "$1.7M",
       "status": "Day-To-Day",
       "injury_note": "",
       "stats": {
@@ -1105,15 +1094,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Miller is showing rapid maturation as a rookie, utilizing his high basketball IQ to impact games on both ends of the floor. Refining his outside shot (28.6% from three) will make him a terrifying modern forward prospect.",
-        "trade_and_contract": "As a rookie on a standard deal, Miller represents high-ceiling long-term value for the organization. The Clippers view him as a cornerstone developmental asset.",
+        "role_and_form": "Baba Miller has provided valuable rookie minutes and frontcourt versatility, averaging 5.7 PPG and 3.0 RPG while battling a day-to-day injury tag. He's enjoyed a stellar recent stretch, highlighted by 15 and 19-point performances against Indiana.",
+        "development_watch": "Shooting 54.8% from the field, Miller displays great cutting instincts and defensive length, though his outside shot (28.6% 3PT) needs polish. His ceiling is high if he develops consistent perimeter range.",
+        "trade_and_contract": "On a rookie salary of $1.7M, he is an exceptional long-term investment. The Clippers view him as a high-upside developmental piece.",
         "ratings": {
-          "offense": 67,
-          "defense": 75,
+          "offense": 69,
+          "defense": 72,
           "playmaking": 60,
           "dev_upside": 85,
-          "trade_buzz": 20
+          "trade_buzz": 45
         }
       }
     },
@@ -1128,20 +1117,20 @@
       "experience": "4 yrs",
       "is_young_core": false,
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4398390.png",
-      "salary": "$2.4M",
+      "salary": "Standard NBA Deal",
       "status": "Active",
       "injury_note": "",
       "stats": {
-        "ppg": 4.1,
-        "rpg": 1.2,
+        "ppg": 4.4,
+        "rpg": 1.1,
         "apg": 2.8,
         "spg": 0.4,
         "bpg": 0.1,
-        "fg_pct": 38.0,
-        "fg3_pct": 32.0,
-        "ft_pct": 60.0,
-        "mpg": 11.7,
-        "gp": 12
+        "fg_pct": 40.4,
+        "fg3_pct": 37.0,
+        "ft_pct": 71.4,
+        "mpg": 11.8,
+        "gp": 13
       },
       "last5": [
         {
@@ -1181,15 +1170,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Pickett acts as a traditional floor general who relies on smart reads rather than elite athleticism, though his 38.0% shooting from the field leaves room for improvement. Reducing empty possessions is key to keeping him on the floor.",
-        "trade_and_contract": "At a modest $2.4M, he is an inexpensive insurance policy at the point guard position. He serves as solid depth rather than a trade centerpiece.",
+        "role_and_form": "Jalen Pickett operates as a steady backup floor general who excels at taking care of the ball and initiating offense (2.8 APG). His last 5 games show strong passing impact, including a 7-assist performance against Memphis.",
+        "development_watch": "Pickett lacks elite athletic burst, relying instead on craftiness, change of pace, and high basketball IQ. Improving his scoring efficiency (40.4% FG) will help cement his backup guard status.",
+        "trade_and_contract": "On a standard NBA deal, he provides low-cost, risk-free depth at the point guard position. He's a reliable third-string operator.",
         "ratings": {
-          "offense": 63,
-          "defense": 61,
+          "offense": 65,
+          "defense": 64,
           "playmaking": 73,
-          "dev_upside": 58,
-          "trade_buzz": 25
+          "dev_upside": 55,
+          "trade_buzz": 35
         }
       }
     },
@@ -1257,15 +1246,15 @@
         }
       ],
       "ai_deep_dive": {
-        "role_and_form": "Tracking current rotation role and recent form.",
-        "development_watch": "Martinelli boasts an ultra-clean 57.1% shooting clip from the floor in his small sample size as a rookie. He is primarily focused on adjusting to the physical demands of the NBA game.",
-        "trade_and_contract": "On a standard rookie deal, his financial impact is negligible. He represents a deep-roster project for the Clippers' scouting staff.",
+        "role_and_form": "Nick Martinelli provides deep reserve forward minutes, appearing sparingly while shooting an efficient 57.1% from the field. He has chipped in modest scoring bursts, including 6 points against Denver and Memphis.",
+        "development_watch": "As an undrafted rookie getting his feet wet, Martinelli's focus is on mastering team concepts and defensive positioning. His sample size is small, but his activity level is encouraging.",
+        "trade_and_contract": "Signed to a standard NBA deal, he occupies a back-end roster spot with minimal financial commitment. He's strictly a developmental project at this stage.",
         "ratings": {
           "offense": 60,
-          "defense": 55,
-          "playmaking": 48,
+          "defense": 61,
+          "playmaking": 50,
           "dev_upside": 65,
-          "trade_buzz": 15
+          "trade_buzz": 25
         }
       }
     },
@@ -1287,13 +1276,13 @@
         "ppg": 2.9,
         "rpg": 0.7,
         "apg": 0.7,
-        "spg": 0.2,
+        "spg": 0.3,
         "bpg": 0.1,
-        "fg_pct": 36.6,
+        "fg_pct": 37.2,
         "fg3_pct": 36.4,
-        "ft_pct": 66.7,
-        "mpg": 8.1,
-        "gp": 14
+        "ft_pct": 60.0,
+        "mpg": 8.2,
+        "gp": 15
       },
       "last5": [
         {
